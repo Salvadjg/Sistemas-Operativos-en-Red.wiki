@@ -12,5 +12,5 @@
 
 ## Peliculas
 
-[SeriesLY](http://seriesly.com)
+[SeriesLY](http://series.ly)
 
