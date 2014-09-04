@@ -14,3 +14,9 @@
 
 * [SeriesLY](http://series.ly)
 
+## Deportes
+
+[Comunio](www.comunio.es)
+
+[Diario AS](www.diarioas.es)
+
