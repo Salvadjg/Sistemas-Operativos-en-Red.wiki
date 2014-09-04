@@ -14,5 +14,3 @@
 
 [SeriesLY](http://seriesly.com)
 
-hola
-adios
