@@ -12,6 +12,7 @@
 
 _Texto Cursiva_
 
-* Links
 [Links](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
+![](http://www.tame.es/images/tamewordpress.png)
 
