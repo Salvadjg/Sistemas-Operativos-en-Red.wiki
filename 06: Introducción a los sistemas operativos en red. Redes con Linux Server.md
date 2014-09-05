@@ -29,7 +29,9 @@ Las características que aportan los sistemas operativos en red son:
 - **Gestión de ususarios**
 - **Gestión de la red**
 
+#### 1.2. Características de Linux Ubuntu Server y Desktop. Versiones
 
+![características](http://www.subeimagenes.com/img/sin-titulo-1081366.png)
 
 ### 2.  Instalación de Linux Ubuntu Server
 ### 3.  Personalización del servidor Linux
