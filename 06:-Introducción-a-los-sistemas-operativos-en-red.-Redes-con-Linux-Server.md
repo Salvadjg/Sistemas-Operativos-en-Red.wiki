@@ -1,0 +1,34 @@
+### 1.  Introducción a los SO en red, Linux en red
+        
+La distribución Linux dispone de dos distribuciones diferentes:
+####           Ubuntu Cliente: 
+Equipos configurados con sistemas operativos monopuestos (desktop), que se conectan y validan al servidor para empezar a trabajar con o sin red
+####           Ubuntu Server: 
+Configurados con distribuciones de sistemas operativos en red (Server), contienen recursos para el cliente y el software de red , La red y el sistema operativo del cliente están coordinados de forma que todos los elementos de la red funcionen correctamente.
+##### Video Tutorial Diferencias entre Cliente-Servidor:
+[Tutorial Cliente-Servidor](https://www.youtube.com/watch?v=bQ_OPHasO3w)
+
+![](http://e-ducativa.catedu.es/44700165/aula/archivos/repositorio//1000/1057/html/Cliente-servidor-2.jpg)
+
+#### 1.1 Software de un sistema en red
+En un entorno de red, los servidores proporcionan recursos a los clientes de la red y el software de red del cliente permite que estos recursos estén disponibles para los equipos del cliente. La red y el sistema operativo del cliente están coordinados.
+
+Normalmente un sistema operativo en red esta en un sistema operativo multitarea, los sistemas operativos actuales están diseñados para poder trabajar con mas de un procesador.
+
+En cuanto al sofware de red necesario para trabajar con estos sistemas operativos, tenemos que considerar:
+#### **El software en los clientes:** Para los usuarios que trabajan como clientes normalmente usan sistemas con UBUNTU Desktop, estos sistemas vienen preparados para no necesitar instalar demasiadas cosas en ellos para conectar con servidores.
+#### **El software de los servidores:** Los sistemas operativos servidores traen incorporados todo el software necesario para que los clientes puedan conectarse a ellos, también incluyen software específico para suministrar servicios a estos clientes.
+
+Tenemos que tener en cuenta que para la gestión de este tipo de infraestructuras informáticas, aparece la figura del **administrador de red**, llamado root en Linux.
+
+Las características que aportan los sistemas operativos en red son:
+
+- **Compartir recursos**
+- **Gestión de ususarios**
+- **Gestión de la red**
+
+
+
+### 2.  Instalación de Linux Ubuntu Server
+### 3.  Personalización del servidor Linux
+### 4.  Actualización del servidor
