@@ -35,6 +35,11 @@ En este apartado vamos a ver las características más importantes y requisitos 
 
 ![características](http://i.gyazo.com/9404de24774a2cdeb255dabc9b204805.png)
 
+#### 1.3 Sistema de archivos en Linux Ubuntu Server
+
+Los SO Linux gestionan varios tipos diferentes de sistemas de archivos, que determinan de que forma se va a gestionar la seguridad y el rendimiento del propio equipo.
+El sistema de archivos utilizado para la distribución Ubuntu es la ext4, la cual es una versión mejorada de la ext3, que a su vez esta es la mejora de la ext2
+
 ### 2.  Instalación de Linux Ubuntu Server
 ### 3.  Personalización del servidor Linux
 ### 4.  Actualización del servidor
