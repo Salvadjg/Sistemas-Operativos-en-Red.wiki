@@ -1,9 +1,9 @@
 ### 1.  Introducción a los SO en red, Linux en red
         
 La distribución Linux dispone de dos distribuciones diferentes:
-####          * Ubuntu Cliente: 
+####           Ubuntu Cliente: 
 Equipos configurados con sistemas operativos monopuestos (desktop), que se conectan y validan al servidor para empezar a trabajar con o sin red
-####          * Ubuntu Server: 
+####           Ubuntu Server: 
 Configurados con distribuciones de sistemas operativos en red (Server), contienen recursos para el cliente y el software de red , La red y el sistema operativo del cliente están coordinados de forma que todos los elementos de la red funcionen correctamente.
 ##### Video Tutorial (Instalación mediante Virtual Box):
 [Tutorial Cliente-Servidor](https://www.youtube.com/watch?v=8kAuPLJrhUk)
