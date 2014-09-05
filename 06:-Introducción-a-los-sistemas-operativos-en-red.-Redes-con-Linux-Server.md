@@ -16,9 +16,9 @@ En un entorno de red, los servidores proporcionan recursos a los clientes de la 
 Normalmente un sistema operativo en red esta en un sistema operativo multitarea, los sistemas operativos actuales están diseñados para poder trabajar con mas de un procesador.
 
 En cuanto al sofware de red necesario para trabajar con estos sistemas operativos, tenemos que considerar:
-#### El software en los clientes: 
+##### El software en los clientes: 
 Para los usuarios que trabajan como clientes normalmente usan sistemas con UBUNTU Desktop, estos sistemas vienen preparados para no necesitar instalar demasiadas cosas en ellos para conectar con servidores.
-#### El software de los servidores: 
+##### El software de los servidores: 
 Los sistemas operativos servidores traen incorporados todo el software necesario para que los clientes puedan conectarse a ellos, también incluyen software específico para suministrar servicios a estos clientes.
 
 Tenemos que tener en cuenta que para la gestión de este tipo de infraestructuras informáticas, aparece la figura del **administrador de red**, llamado root en Linux.
