@@ -4,6 +4,8 @@
 Equipos configurados con sistemas operativos monopuestos (desktop), que se conectan y validan al servidor para empezar a trabar en red
 ####          * Ubuntu Server: 
 Configurados con distribuciones de sistemas operativos en red (Server), contienen recursos para el cliente y el software de red , La red y el sistema operativo del cliente están coordinados de forma que todos los elementos de la red funcionen correctamente.
+##### Video Tutorial (Instalación mediante Virtual Box):
+[Tutorial Cliente-Servidor](https://www.youtube.com/watch?v=8kAuPLJrhUk)
 
 ### 2.  Instalación de Linux Ubuntu Server
 ### 3.  Personalización del servidor Linux
