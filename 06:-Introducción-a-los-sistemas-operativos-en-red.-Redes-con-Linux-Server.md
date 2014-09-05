@@ -42,6 +42,8 @@ El sistema de archivos utilizado para la distribución Ubuntu es la ext4, la cua
 
 ![Características de los sistemas de archivos](http://i.gyazo.com/eb6367cac15f957ce4c3396965b425b1.png)
 
+Linux tambien utiliza un espacio de memoria para realizar la paginación de los programas. Esta zona es la llamada **swap** o  de **intercambio**, es un espacio de disco que se configura durante el proceso de instalación y que tiene su propia estructura.
+
 ### 2.  Instalación de Linux Ubuntu Server
 ### 3.  Personalización del servidor Linux
 ### 4.  Actualización del servidor
