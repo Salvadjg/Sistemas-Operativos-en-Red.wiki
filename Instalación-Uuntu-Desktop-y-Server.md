@@ -5,3 +5,5 @@ Abreviatura de "Long Term Support", Ubuntu produce una nueva versión de Ubuntu 
 
 ![Ventana de apoyo](http://i.gyazo.com/01a479c8c3ba328810302092f838a940.png)
 
+
+
