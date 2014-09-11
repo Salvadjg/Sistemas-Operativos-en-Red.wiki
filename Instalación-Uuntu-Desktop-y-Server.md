@@ -8,3 +8,6 @@ Abreviatura de "Long Term Support", Ubuntu produce una nueva versión de Ubuntu 
 ### 2. Memoria SWAP 
 [SWAP]:https://www.youtube.com/watch?v=xAYHNFye1x4 "SWAP"
 
+El espacio de memoria de intercambio o [SWAP] es lo que se conoce como **memoria virtual**, la diferencia entre memoria virtual y memoria real es que, la memoria virtual utiliza espacio en la unidad de almacenamiento en lugar que un modulo de memoria. Cuando la memoria real se agota, el sistema copia parte del contenido de esta directamente en este espacio de memoria de intercambio a fin de poder realizar otras tareas  
+ 
+
