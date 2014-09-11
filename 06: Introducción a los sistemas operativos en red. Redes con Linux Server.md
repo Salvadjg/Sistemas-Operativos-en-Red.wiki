@@ -63,6 +63,9 @@ Linux tambien utiliza un espacio de memoria para realizar la paginación de los 
 -6º Paso: Seleccion del los servicios que nos ofrecerá el servidor
 ![6º Paso](http://i.gyazo.com/1e93d364c355444705e3b57ceb4ca039.png)
 
+-7º Paso: Terminar la Instalación
+![7º paso](http://i.gyazo.com/888ee3a57f424451f8eeac1520e2cf5b.png)
+
 ### 3.  Personalización del servidor Linux
 ### 4.  Actualización del servidor
 ### 5. Glosario
