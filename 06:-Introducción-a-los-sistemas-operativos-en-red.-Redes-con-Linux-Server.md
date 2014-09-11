@@ -48,3 +48,5 @@ Linux tambien utiliza un espacio de memoria para realizar la paginación de los 
 ### 3.  Personalización del servidor Linux
 ### 4.  Actualización del servidor
 ### 5. Glosario
+
+[LTS](https://github.com/Salvadjg/Sistemas-Operativos-en-Red/wiki/Instalaci%C3%B3n-Uuntu-Desktop-y-Server)
