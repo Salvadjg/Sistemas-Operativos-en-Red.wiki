@@ -25,7 +25,9 @@ Es un sistema de gestión de colúmenes lógicos o sistemas de archivos, que es 
 Hay 3 conceptos que [LMV] administra:
 
 -Grupos de volúmenes 
+
 -Volúmenes físicos
+
 -Volúmenes Lógicos 
 
 Un grupo de volúmenes es una colección con nombres de volúmenes físicos y lógicos. Los sistemas típicos sólo necesitan un grupo de volúmenes para contener todos los volúmenes físicos y lógicos del sistema.
