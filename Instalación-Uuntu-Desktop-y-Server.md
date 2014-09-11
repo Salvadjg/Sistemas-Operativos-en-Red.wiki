@@ -21,7 +21,7 @@ MAAS apoya el despliegue de infraestructuras como, **OpenStack**, **Hadoop**, **
 [LMV]:https://wiki.ubuntu.com/Lvm "LMV"
 Es un sistema de gestión de colúmenes lógicos o sistemas de archivos, que es mucho más avanzada y flexible que el tradicional método de particionar un disco en uno o más segmentos.
 
-####Los Fundamentos de [LMV]
+#####Los Fundamentos de [LMV]
 Hay 3 conceptos que [LMV] administra:
 -Grupos de volúmenes 
 -Volúmenes físicos
