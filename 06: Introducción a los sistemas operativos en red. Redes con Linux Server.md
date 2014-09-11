@@ -47,3 +47,4 @@ Linux tambien utiliza un espacio de memoria para realizar la paginación de los 
 ### 2.  Instalación de Linux Ubuntu Server
 ### 3.  Personalización del servidor Linux
 ### 4.  Actualización del servidor
+### 5. Glosario
