@@ -48,6 +48,21 @@ Linux tambien utiliza un espacio de memoria para realizar la paginación de los 
 - 1r Paso: Seleccionar La instalación
  ![1r Paso](http://i.gyazo.com/ebaf04e76d9204124ee2d6348e371142.png)
 
+-2º Paso: Selección de Idioma y configuración del taclado
+![2º Paso](http://i.gyazo.com/2d002b387ff89e38cc7569636e205fb4.png)
+
+-3r Paso: Crear Cuenta de Usuario y contraseña
+![3r paso](http://i.gyazo.com/db77d7031e5d2369466cc12731e84387.png)
+
+-4º Paso: Particionar el Disco Duro
+![4º paso](http://i.gyazo.com/d85480110d11d0f210fd394e5fdeeb3d.png)
+
+-5º Paso: Instalación en curso
+![5º paso](http://i.gyazo.com/93f879cd08cb3eeb634a5e5a54f0dde4.png)
+
+-6º Paso: Seleccion del los servicios que nos ofrecerá el servidor
+![6º Paso](http://i.gyazo.com/1e93d364c355444705e3b57ceb4ca039.png)
+
 ### 3.  Personalización del servidor Linux
 ### 4.  Actualización del servidor
 ### 5. Glosario
