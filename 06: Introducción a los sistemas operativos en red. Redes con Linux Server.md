@@ -49,4 +49,10 @@ Linux tambien utiliza un espacio de memoria para realizar la paginación de los 
 ### 4.  Actualización del servidor
 ### 5. Glosario
 
-[LTS](https://github.com/Salvadjg/Sistemas-Operativos-en-Red/wiki/Instalaci%C3%B3n-Uuntu-Desktop-y-Server)
+- [LTS](https://github.com/Salvadjg/Sistemas-Operativos-en-Red/wiki/Instalaci%C3%B3n-Uuntu-Desktop-y-Server)
+
+- [Memoria SWAP](https://github.com/Salvadjg/Sistemas-Operativos-en-Red/wiki/Instalaci%C3%B3n-Uuntu-Desktop-y-Server#2-memoria-swap)
+
+- [MAAS](https://github.com/Salvadjg/Sistemas-Operativos-en-Red/wiki/Instalaci%C3%B3n-Uuntu-Desktop-y-Server#3-maas)
+
+- [LVM (Logical Volume Manager)](https://github.com/Salvadjg/Sistemas-Operativos-en-Red/wiki/Instalaci%C3%B3n-Uuntu-Desktop-y-Server#4-lvm-logical-volume-manager)
