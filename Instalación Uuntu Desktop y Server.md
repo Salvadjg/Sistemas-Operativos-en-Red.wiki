@@ -23,6 +23,7 @@ Es un sistema de gestión de colúmenes lógicos o sistemas de archivos, que es 
 
 #####Los Fundamentos de [LMV]
 Hay 3 conceptos que [LMV] administra:
+
 -Grupos de volúmenes 
 -Volúmenes físicos
 -Volúmenes Lógicos 
