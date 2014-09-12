@@ -66,4 +66,12 @@ En el guiado, disponemos de 3 opciones para la configuracion del disco, mientras
 Si, ya que es el espacio de memoria reservado para la gestión de la memoria.
 
 ### Actividad 12
-### Indica para que 
+### Indica para que se instalan los siguientes servicios  durante la instalación de Linux Server: DNS, SAMBA, SHH y print server.
+
+- _**DNS**_: Para llevar una gestión de nombres de dominio.
+
+- _**Samba**_: Poder intercambiar información y servicios con clientes de otro el SO Windows
+
+- _**SHH**_: Servicio para acceder a máquinas remotas desde una red.
+
+- _**Print server**_: Servicio el cual nos ofrece para las impresoras en red
