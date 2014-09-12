@@ -23,4 +23,7 @@ Se podrán instalar siempre y cuando cumplan los requisitos mínimos pertinentes
 
 ### Actividad 4
 #####¿Que sistema de archivos utilizaremos normalmente para instalar equipos en entorno Linux?
-Utilizaremos los sistemas de archivos **ext3/ext4**
+Utilizaremos los sistemas de archivos _**ext3/ext4**_
+
+### Actividad 5
+##### Si utilizamos el sistema de archivos _**ext4**_ en servidores Linux, ¿que ventajas y desventajas encontraremos respecto a los archivos _**ext3**_
