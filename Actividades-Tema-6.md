@@ -75,3 +75,13 @@ Si, ya que es el espacio de memoria reservado para la gestión de la memoria.
 - _**SHH**_: Servicio para acceder a máquinas remotas desde una red.
 
 - _**Print server**_: Servicio el cual nos ofrece para las impresoras en red
+
+### Actividad 13
+#####¿Que ocurre si durante la instalación de Linux Server instalamos un servicio el cual no vamos a utilizar después?
+
+Nada, simplemente el proceso de instalación lo instalara, pero al finalizar la instalación nosotros mismos lo podremos desinstalar.
+
+### Actividad 14
+#####¿Se pueden instalar posteriormente en Linux Server los servicios no instalados durante el proceso de instalación?
+
+Si, sin ningún problema, mediante una seria de comandos.  
