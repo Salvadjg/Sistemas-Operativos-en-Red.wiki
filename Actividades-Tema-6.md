@@ -36,6 +36,7 @@ Utilizaremos los sistemas de archivos _**ext3/ext4**_
 
 ### Actividad 6
 ##### ¿ De que tipo son las particiones que pueden gestionar los SO de la familia Linux?
+[Video Tutorial Particiones Ubuntu](https://www.youtube.com/watch?v=hEKb7tk4uyU)
 
 - Primarias
 
