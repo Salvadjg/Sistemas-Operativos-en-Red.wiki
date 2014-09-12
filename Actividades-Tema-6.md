@@ -43,3 +43,8 @@ Utilizaremos los sistemas de archivos _**ext3/ext4**_
 - Extendidas 
 
 - Lógicas
+
+### Actividad 7
+####¿Que sistema de archivos puede gestionar Linux en sus particiones?
+
+![sistema archivos](http://i.gyazo.com/050327245a55bceccba17122609c259f.png)
