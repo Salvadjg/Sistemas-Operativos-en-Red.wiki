@@ -36,3 +36,9 @@ Utilizaremos los sistemas de archivos _**ext3/ext4**_
 
 ### Actividad 6
 ##### ¿ De que tipo son las particiones que pueden gestionar los SO de la familia Linux?
+
+- Primarias
+
+- Extendidas 
+
+- Lógicas
