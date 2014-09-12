@@ -48,3 +48,22 @@ Utilizaremos los sistemas de archivos _**ext3/ext4**_
 ####¿Que sistema de archivos puede gestionar Linux en sus particiones?
 
 ![sistema archivos](http://i.gyazo.com/050327245a55bceccba17122609c259f.png)
+
+### Actividad 8
+#####¿Puedo instalar un SO Linux en una partición que no esta activa?
+No, necesitamos que este activa.
+
+### Actividad 9
+#####¿Se pueden redimensionar particiones durante el proceso de instalación en Linux Server?
+En un linux SERVER no, durante la instalación de un Linux Desktop si.
+
+### Actividad 10
+#####¿QUe diferencias existe entre instalar el SO Linux Server de forma guiada o de forma manual?
+En el guiado, disponemos de 3 opciones para la configuracion del disco, mientras que de forma manual nosotros mismos elegimos la configuración del disco.
+
+### Actividad 11
+#####¿Es obligatoria la partición de swap para instalar Linux server?
+Si, ya que es el espacio de memoria reservado para la gestión de la memoria.
+
+### Actividad 12
+### Indica para que 
