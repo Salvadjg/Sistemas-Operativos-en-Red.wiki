@@ -33,3 +33,6 @@ Utilizaremos los sistemas de archivos _**ext3/ext4**_
 - Se mejora la eficiencia de los descriptores de disco
 - _**ext4**_ puede retrasar la ubicación de espacio de disco hasta el último momento, mejorando el rendimiento
 - Más cantidad de subdirectorios   
+
+### Actividad 6
+##### ¿ De que tipo son las particiones que pueden gestionar los SO de la familia Linux?
