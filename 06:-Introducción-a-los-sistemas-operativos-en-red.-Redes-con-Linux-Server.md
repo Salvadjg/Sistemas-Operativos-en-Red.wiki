@@ -77,3 +77,7 @@ Linux tambien utiliza un espacio de memoria para realizar la paginación de los 
 - [MAAS](https://github.com/Salvadjg/Sistemas-Operativos-en-Red/wiki/Instalaci%C3%B3n-Uuntu-Desktop-y-Server#3-maas)
 
 - [LVM (Logical Volume Manager)](https://github.com/Salvadjg/Sistemas-Operativos-en-Red/wiki/Instalaci%C3%B3n-Uuntu-Desktop-y-Server#4-lvm-logical-volume-manager) 
+
+### 6. Actividades del Tema
+
+[Actividades del Tema](https://github.com/Salvadjg/Sistemas-Operativos-en-Red/wiki/Actividades-Tema-6)
