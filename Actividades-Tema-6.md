@@ -26,4 +26,10 @@ Se podrán instalar siempre y cuando cumplan los requisitos mínimos pertinentes
 Utilizaremos los sistemas de archivos _**ext3/ext4**_
 
 ### Actividad 5
-##### Si utilizamos el sistema de archivos _**ext4**_ en servidores Linux, ¿que ventajas y desventajas encontraremos respecto a los archivos _**ext3**_
+##### Si utilizamos el sistema de archivos _**ext4**_ en servidores Linux, ¿que ventajas y desventajas encontraremos respecto a los archivos _**ext3**_?
+
+- Rendimiento y tasa de transferencia superior a la _*ext3*_
+- Sistemas de fichero de mayor tamaño: - El tamaño máximo de _*ext3*_ es de 32 Tb mientras que el de _*ext4*_ permite tamaños de hasta 1 exabyite
+- Se mejora la eficiencia de los descriptores de disco
+- *_ext4*_ puede retrasar la ubicación de espacio de disco hasta el último momento, mejorando el rendimiento
+- Más cantidad de subdirectorios   
