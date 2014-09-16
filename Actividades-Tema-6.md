@@ -84,4 +84,4 @@ Nada, simplemente el proceso de instalación lo instalara, pero al finalizar la 
 ### Actividad 14
 #####¿Se pueden instalar posteriormente en Linux Server los servicios no instalados durante el proceso de instalación?
 
-Si, sin ningún problema, mediante una seria de comandos.  
+Si, sin ningún problema, mediante una serie de comandos.  
