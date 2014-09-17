@@ -14,6 +14,8 @@ ls -la= muestra los atrivutos con los directorios ocultos
 
 mkdir= Crear directorios
 
+rm= eliminar fichero
+
 rmdir= Eliminar directorios
 
 rmdir -R= Eliminar directorios con contenido
