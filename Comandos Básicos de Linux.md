@@ -41,6 +41,6 @@ mount: montar dispositivos USB
 ifconfig: configuración de la red
 		-a: Muestra todas, tanto las activas como las inactivas 
 
-Unir 2 comandos en 1: &
-               ejemplo: sudo apt-get upgrade & upgrate
+Unir 2 comandos en 1: &&
+               ejemplo: sudo apt-get upgrade && upgrate
   
