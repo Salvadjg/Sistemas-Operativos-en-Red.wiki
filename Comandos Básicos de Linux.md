@@ -54,5 +54,5 @@ ifconfig: configuración de la red
 
 Unir 2 comandos en 1: &&
 
-               ejemplo: sudo apt-get upgrade && upgrate
+         ej: sudo apt-get upgrade && upgrate
   
