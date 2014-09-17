@@ -15,6 +15,7 @@ ls -la= muestra los atrivutos con los directorios ocultos
 mkdir= Crear directorios
 
 rmdir= Eliminar directorios
+
 rmdir -R= Eliminar directorios con contenido
 
 chmod= aplicar atributos a archivos o directorios 
