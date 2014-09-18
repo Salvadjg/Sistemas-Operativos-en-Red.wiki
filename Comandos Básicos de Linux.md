@@ -1,58 +1,64 @@
-pwd= muestra la ruta absoluta el que se esá situado
+**pwd**= muestra la ruta absoluta el que se esá situado
 
-clear= limpiar la pantalla del comando
+**clear**= limpiar la pantalla del comando
 
-man= ayuda del comando
+**man**= ayuda del comando
 
-ls= Contenido de la carpeta
+**ls**= Contenido de la carpeta
 
-ls -R= Visualiza la estructura de directorios o carpetas
+**ls -R**= Visualiza la estructura de directorios o carpetas
 
-ls -ls= muestra los atrivutos de los archivos
+**ls -ls**= muestra los atrivutos de los archivos
 
-ls -la= muestra los atrivutos con los directorios ocultos
+**ls -la**= muestra los atrivutos con los directorios ocultos
 
-mkdir= Crear directorios
+**mkdir**= Crear directorios
 
-rm= eliminar fichero
+**rm**= eliminar fichero
 
-rmdir= Eliminar directorios
+**rmdir**= Eliminar directorios
 
-rmdir -R= Eliminar directorios con contenido
+**rmdir** -R= Eliminar directorios con contenido
 
-chmod= aplicar atributos a archivos o directorios 
+**chmod**= aplicar atributos a archivos o directorios 
 
 	ej: chmod ugo+x Archivo1.txt
 
-nano= edita o crea archivos
+**nano**= edita o crea archivos
 
-cat= ver el contenido de los archivos
+**cat**= ver el contenido de los archivos
 
-gedit= editor de texto gráfico
+**gedit**= editor de texto gráfico
 
-mv= cambiar el nombre a un archivo/directorio
+**mv**= cambiar el nombre a un archivo/directorio
 
-cp= copiar archivos o directorios
+**cp**= copiar archivos o directorios
 
-tar= compromir archivo
+**tar**= compromir archivo
 
 	ej: tar -cvf (nombre archivo)= Comprimir archivo
 
 	    tar -xvf (nombre archivo)= Descomprimir archivo
 
-umount: desmontar dispositivos USB
+**umount**: desmontar dispositivos USB
 
 	ej: sudo umonunt /media/"nombre del dispositivo"
 
-mount: montar dispositivos USB
+**mount**: montar dispositivos USB
 
 	ej: sudo mount /dev/sdc1/ media/miusb
 
-ifconfig: configuración de la red
+**ifconfig**: configuración de la red
 
 		-a: Muestra todas, tanto las activas como las inactivas 
 
-Unir 2 comandos en 1: &&
+ **&&**: Unir 2 comandos en 1:
 
          ej: sudo apt-get upgrade && upgrate
+
+**Who**: Lista los usuarios conectados en ese preciso momento a la red, el tiempo que llevan conectados y el nombre del host.
+
+**Who am i**: Muestra el nombre del usuario el cual invoca el comando
+
+**Finger**: Muestra el nombre de acceso de usuario, el nombre real del terminal y el estado de escritura, el tiempo parado, la hora de acceso, la localozación de la oficina y el teléfono de la oficina.
   
