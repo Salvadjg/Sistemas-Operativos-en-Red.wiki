@@ -74,3 +74,9 @@
 [Comandos Linux](http://es.hscripts.com/tutoriales/linux-commands/)
 
 ###Configuración
+##### Fichero /etc/hosts
+Es un fichero de texto que asocia direcciones Ip con nombres de host, con una linea para cada dirección Ip.
+Los campos de cada entrada están separados un número de espacios en blanco y/o caracteres. El texto que sigue con un caracter "#" es un comentario y es ignorado. Los nombres de hosts pueden contener sólo caracteres alfabéticos, signos menos "-" y puntos "."
+El formato de la tabla hosts está descrito en RFC 952*
+
+*RFC 952= "Programa de Implantación del Sistema de Nombres de Dominio"
