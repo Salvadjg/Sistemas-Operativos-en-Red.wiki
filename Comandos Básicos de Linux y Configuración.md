@@ -80,3 +80,17 @@ Los campos de cada entrada están separados un número de espacios en blanco y/o
 El formato de la tabla hosts está descrito en RFC 952*
 
 *RFC 952= "Programa de Implantación del Sistema de Nombres de Dominio"
+
+##### Fichero /etc/hostname
+Fichero utilizado para mostrar o establecer el nombre actual del sistema. Muchos programas de trabajo de red usan dicho fichero para identificar a la máquina.
+En pocas palabras, muestra o establece el nombre del sistema.
+
+##### Fichero /etc/interfaces
+[ifup]:http://es.wikipedia.org/wiki/Ifup "ifup" 
+[ifdown]:http://es.wikipedia.org/wiki/Ifup "ifdown"
+
+Fichero utilizado para la configuración de la interfaz de red para [ifup] y [ifdown]. También contiene la configuración de interfaz de red, aquí es donde se configura como el sistema esta conectado a la red.
+
+##### Fichero /etc/environment
+Archivo destinado específicamente para le configuración de variables de entorno para todo el sistema. No es un archivo de comandos,sino que se compone de expresiones de asignación, uno por linea.
+
