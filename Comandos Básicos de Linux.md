@@ -62,12 +62,9 @@
 
 **Finger**: Muestra el nombre de acceso de usuario, el nombre real del terminal y el estado de escritura, el tiempo parado, la hora de acceso, la localozación de la oficina y el teléfono de la oficina.
 
-**passwd**: Comando usado 
+**passwd**: Comando usado para cambiar tu contraseña
 
-
-
-
-
+**wc**: Comando utilicado para saber el número de palabras que compone uno o mas archivos.
 
 
 
