@@ -96,3 +96,6 @@ Archivo destinado específicamente para le configuración de variables de entorn
 
 ##### Diferencias entre Interface Loopback y Interface ethernet0
 
+Interface Loop`back es una interfaz de red virtual. Las direcciones de rango "127.0.0.0/8" son direcciones de loopback, de la cual la que se utiliza de forma mayoritaria es la "127.0.0.1" por ser la primera de dicho rango.
+[Loopback](https://www.youtube.com/watch?v=Bl-Vc3lIn2s)
+
