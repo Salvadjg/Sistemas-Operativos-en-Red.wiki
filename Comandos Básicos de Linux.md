@@ -61,4 +61,15 @@
 **Who am i**: Muestra el nombre del usuario el cual invoca el comando
 
 **Finger**: Muestra el nombre de acceso de usuario, el nombre real del terminal y el estado de escritura, el tiempo parado, la hora de acceso, la localozación de la oficina y el teléfono de la oficina.
-  
+
+**passwd**: Comando usado 
+
+
+
+
+
+
+
+
+##### Todos los comandos y su información:
+[Comandos Linux](http://es.hscripts.com/tutoriales/linux-commands/)
