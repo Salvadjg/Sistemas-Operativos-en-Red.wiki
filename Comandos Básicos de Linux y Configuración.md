@@ -94,3 +94,5 @@ Fichero utilizado para la configuración de la interfaz de red para [ifup] y [if
 ##### Fichero /etc/environment
 Archivo destinado específicamente para le configuración de variables de entorno para todo el sistema. No es un archivo de comandos,sino que se compone de expresiones de asignación, uno por linea.
 
+##### Diferencias entre Interface Loopback y Interface ethernet0
+
