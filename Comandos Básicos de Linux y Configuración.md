@@ -1,3 +1,5 @@
+###Comandos
+
 **pwd**= muestra la ruta absoluta el que se esá situado
 
 **clear**= limpiar la pantalla del comando
@@ -70,3 +72,5 @@
 
 ##### Todos los comandos y su información:
 [Comandos Linux](http://es.hscripts.com/tutoriales/linux-commands/)
+
+###Configuración
