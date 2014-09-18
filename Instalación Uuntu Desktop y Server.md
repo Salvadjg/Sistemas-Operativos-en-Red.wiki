@@ -37,3 +37,8 @@ Hay 3 conceptos que [LMV] administra:
 Un grupo de volúmenes es una colección con nombres de volúmenes físicos y lógicos. Los sistemas típicos sólo necesitan un grupo de volúmenes para contener todos los volúmenes físicos y lógicos del sistema.
 
 ![LMV](http://upload.wikimedia.org/wikipedia/commons/thumb/1/19/LVM-esquema_basico.PNG/640px-LVM-esquema_basico.PNG)
+
+### 5. Instalación de los paquetes de Ubuntu Server para Ubuntu Desktop`
+
+
+[Instalación paquetes Ubuntu Server-Desktop](http://www.ubuntu-guia.com/2014/04/software-y-actualizaciones-en-ubuntu.html)
