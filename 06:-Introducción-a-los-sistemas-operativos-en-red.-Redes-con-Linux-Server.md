@@ -73,7 +73,7 @@ Para introducir a nuestro equipo una IP estática procedemos a modificar el arch
 ![interface](http://i.gyazo.com/e7675eb178e9570b5c0c2c2cc717f4fb.png)
 - En el apartado donde pone en la imagen _static_ nos encontraremos que pone _DHCP_ el cual lo modificamos
 
--Después introducimos los datos pertinentes para la configuración de nuestra red privada 
+- Después introducimos los datos pertinentes para la configuración de nuestra red privada 
 ### 4.  Actualización del servidor
 ### 5. Glosario
 
