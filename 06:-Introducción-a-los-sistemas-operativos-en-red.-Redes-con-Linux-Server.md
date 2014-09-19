@@ -69,7 +69,7 @@ Linux tambien utiliza un espacio de memoria para realizar la paginación de los 
 ### 3.  Personalización del servidor Linux
 #### 3.3 Cambiar o configurar la red del equipo 
 Por defecto en cada instalación del SO de distribuciones Linux, la red se configura automáticamente. Esta configuración automática llamada **itinerante** incluye la configuración de una dirección Ip automaticamente o forma dinámica.
-Para introducir a nuestro equipo una IP estática procedemos a modificar el archivo _**interfaces**_, dicho fichero lo podemos encontrar en la ruta: **/etc/network/interfaces, llegados a este punto modificaremos mediante el editor **nano** el fichero introduciendo los siguientes datos:
+Para introducir a nuestro equipo una IP estática procedemos a modificar el archivo _**interfaces**_, dicho fichero lo podemos encontrar en la ruta: **/etc/network/interfaces**, llegados a este punto modificaremos mediante el editor         **nano** el fichero introduciendo los siguientes datos:
 ![interface](http://i.gyazo.com/e7675eb178e9570b5c0c2c2cc717f4fb.png)
 - En el apartado donde pone en la imagen _static_ nos encontraremos que pone _DHCP_ el cual lo modificamos
 
