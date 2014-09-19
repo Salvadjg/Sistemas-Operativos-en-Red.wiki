@@ -78,6 +78,8 @@ Para introducir a nuestro equipo una IP estática procedemos a modificar el arch
 Después de estos pasos tendremos que reiniciar nuestra configuración de red para que la nueva configuración se haga efectiva, pondremos el siguiente comando:
 
 **sudo /etc/init.d/networking restar**, con esto ya tendremos la configuración asiganda
+
+NOTA: si utilizamos un programa de máquina virtual para crear el servidor, deberemos configurar la tarjeta de red en modo _BRIDGE_ no en modo _NAT_
 ### 4.  Actualización del servidor
 ### 5. Glosario
 
