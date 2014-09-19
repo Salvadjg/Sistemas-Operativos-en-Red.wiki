@@ -74,6 +74,10 @@ Para introducir a nuestro equipo una IP estática procedemos a modificar el arch
 - En el apartado donde pone en la imagen _static_ nos encontraremos que pone _DHCP_ el cual lo modificamos
 
 - Después introducimos los datos pertinentes para la configuración de nuestra red privada 
+
+Después de estos pasos tendremos que reiniciar nuestra configuración de red para que la nueva configuración se haga efectiva, pondremos el siguiente comando:
+
+**sudo /etc/init.d/networking restar**, con esto ya tendremos la configuración asiganda
 ### 4.  Actualización del servidor
 ### 5. Glosario
 
