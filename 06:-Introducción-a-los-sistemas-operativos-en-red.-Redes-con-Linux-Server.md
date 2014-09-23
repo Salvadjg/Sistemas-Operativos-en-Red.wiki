@@ -87,7 +87,7 @@ Actualizamos el SO UBUNTU Linux mediante el terminal con el comando:
 
 - **sudo apt-get upgrade**: El cual lo utilizamos para la instalación de las actualizaciones que se descarguen referentes con el archivo _sources.list_
 
-- **sudo do-release -upgrade**: Utilizado para actualizar nuestra versión antigua de UBUNTU a la actual.
+- **sudo do-release-upgrade**: Utilizado para actualizar nuestra versión antigua de UBUNTU a la actual.
 ### 5. Glosario
 
 - [LTS](https://github.com/Salvadjg/Sistemas-Operativos-en-Red/wiki/Instalaci%C3%B3n-Uuntu-Desktop-y-Server)
