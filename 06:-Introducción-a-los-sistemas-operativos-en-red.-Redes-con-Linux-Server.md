@@ -83,11 +83,11 @@ NOTA: si utilizamos un programa de máquina virtual para crear el servidor, debe
 ### 4.  Actualización del servidor
 
 Actualizamos el SO UBUNTU Linux mediante el terminal con el comando:
-```bash
-sudo apt-get update: Este comando lo que hace es revisar el archivo situado en _/etc/apt/sources.list_si en los repositorios que contiene existe algun tipo de actualización.
+    -sudo apt-get update: Este comando lo que hace es revisar el archivo situado en _/etc/apt/sources.list_si en los repositorios que contiene existe algun tipo de actualización.
 
-sudo apt-get upgrade: El cual lo utilizamos para la instalación de las actualizaciones que se descarguen referentes con el archivo _sources.list_
-```
+      -sudo apt-get upgrade: El cual lo utilizamos para la instalación de las actualizaciones que se descarguen referentes con el archivo _sources.list_
+
+      -sudo do-release-upgrade**: Utilizado para actualizar nuestra versión antigua de UBUNTU a la actual.
 sudo do-release-upgrade**: Utilizado para actualizar nuestra versión antigua de UBUNTU a la actual.
 ### 5. Glosario
 
