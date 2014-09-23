@@ -1,4 +1,4 @@
-### 1. 2 Introducción a los SO en red, Linux en red
+### 1. Introducción a los SO en red, Linux en red
         
 La distribución Linux dispone de dos distribuciones diferentes:
 ####           Ubuntu Cliente: 
