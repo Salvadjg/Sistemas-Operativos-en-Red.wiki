@@ -1,4 +1,33 @@
 ### 1. inicio de sesión y cierre de Ubuntu Server
+#### 1.2 Cierre de sesión y  del sistema
+
+**Halt & Poweroff** : Cierre automático del sistema
+  
+**Shutdown** : Cierre de sesión y del sistema según lo que se necesite aparte de también utilizarse para, apagar el equipo a una hora determinada, reiniciar en un tiempo determinado etc...
+
+**Reboot** : Reinicia el equipo
+
+#####EJEMPLOS
+```Bash
+$ #Apagar el sistema inmediatamente:
+$ sudo shutdown -h now
+
+$ #Apaga el sistema en 5 minutos
+$ sudo shutdown -h 5
+
+$ # Apaga el sistema a las 14:25h
+$ sudo shutdown -h 14:25
+
+$ # Reinicia el sistema inmediatamente
+$ sudo shutdown -r now
+
+$ # Reinicia el sistema en 15 minutos y presenta un mensaje en pantalla
+$ sudo shutdown -r +15 <<En 15 minutos el sistema se reiniciará>>
+
+$ # Reinicia el sistema a las 00:25h
+$ sudo shutdown -r 00:25
+```
+
 ### 2. Instalación de software de red en Ubuntu Server
 ### 3. Conexión al servidor Linux por SSH
 [RSA]:http://es.wikipedia.org/wiki/RSA "RSA"
