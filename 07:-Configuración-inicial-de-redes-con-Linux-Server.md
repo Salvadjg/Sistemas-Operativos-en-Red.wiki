@@ -38,6 +38,8 @@ Samba es una implementación libre del protocolo de archivos compartidos de Micr
 Sistema de Nombres de Dominio, es un sistema de nomenclatura jerárquica para computadoras, servicios o cualquier recurso conectado a la red, que asocia nombres de equipos y dominios con direcciones IP y  a la inversa.
 #####Print Server
 Es un servicio que permite hacer que un equipo que sea el que administre de forma centralizada las impresoras de una red.
+##### Video NETSTAT
+[NETSTAT](https://www.youtube.com/watch?v=eUgSCOkd-Po)
 
 
 ### 3. Conexión al servidor Linux por SSH
