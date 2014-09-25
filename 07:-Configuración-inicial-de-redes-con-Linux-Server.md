@@ -29,6 +29,12 @@ $ sudo shutdown -r 00:25
 ```
 
 ### 2. Instalación de software de red en Ubuntu Server
+
+##### OpenSSH
+OpenSSH es una versión libre de disposición de la Secure Shell ([SSH]), protocolo de la familia de herramientas para controlar de forma remota un ordenador o la transferencia de archivos entre ordenadores. OpenSSH proporciona un daemon server y herrramientas de cliente para facilitar las operaciones de control y de transferencia de archivos remotas, seguras y codificadas.
+##### Samba
+Samba es una implementación libre del protocolo de archivos compartidos de Microsoft Windows, para sistemas de tipo UNIX. Entre los sistemas tipo UNIX en los que se puede ejecutar Samba, están las distribuciones GNU/Linux, Solaris y las diferentes variantes BSD entre las que podemos encontrar el Mac OS X Server de Apple
+
 ### 3. Conexión al servidor Linux por SSH
 [RSA]:http://es.wikipedia.org/wiki/RSA "RSA"
 [SSH]:http://es.wikipedia.org/wiki/Secure_Shell "SSH"
