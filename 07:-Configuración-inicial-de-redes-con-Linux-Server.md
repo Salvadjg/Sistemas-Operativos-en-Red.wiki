@@ -7,7 +7,7 @@
 
 **Reboot** : Reinicia el equipo
 
-#####EJEMPLOS
+######Ejemplos
 ```Bash
 $ #Apagar el sistema inmediatamente:
 $ sudo shutdown -h now
