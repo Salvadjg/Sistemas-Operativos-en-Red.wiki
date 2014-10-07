@@ -56,3 +56,14 @@ OpenSSH es una versión libre de disposición de la Secure Shell ([SSH]), protoc
 
 
 ### 4. Usuarios en Linux Server
+En este apartado vamos a aprender a gestionar los Usuarios Locales del sistema, es decir, su gestión, alta, baja, y modificación solo afectaran al equipo que estemos gestionando estos usuarios, pero no al resto equipos de la red.
+#### 4.1. Alta de usuarios Linux
+Linux necesita siempre que un  usuario se valide ante el sistema para poder trabajar en él. Como sistema multiusuario que es, se pueden validar simultaneamente varios usuarios. Cada uno de ellos iniciará sesión de trabajo en un terminal y realizará tareas de administración sobre lasx que tenga privilegios.
+* Para dar de alta un usuario aplicaremos los siguientes comandos:
+```Bash
+$ sudo adduser <nombre_usuario>
+```
+Seguidamente nos aparecerá todos los datos que el sistema ha creado para el Usuario que hemos creado y nos pedirá que introduzcamos la contraseña pertinente
+
+![users](http://i.gyazo.com/e5df57cc7ad96bc57a5ed12a6140669f.png)
+  
