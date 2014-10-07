@@ -94,10 +94,14 @@ Una vez dados de alta los usuarios, podemos modificar cualquiera de sus datos, c
 Para poder realizar todas estas modificaciones utilizaremos el comando _*usermod*_ y sus variantes para aplicar los diferentes cambios que se pueden realizar.
 
 ```Bash
-$ sudo usermod -d : Nuevo directorio personal de trabajo
-$ sudo usermod -e : Modificar fecha de espiración de la cuanta de usuario
-$ sudo usermod -g : Cambiar el GID del grupo al que pertenece
-$ sudo usermod -l : Modificar el login del usuario
+# Nuevo directorio personal de trabajo
+$ sudo usermod -d  
+# Modificar fecha de espiración de la cuanta de usuario
+$ sudo usermod -e 
+# Cambiar el GID del grupo al que pertenece 
+$ sudo usermod -g 
+# Modificar el login del usuario 
+$ sudo usermod -l  
 $ sudo usermod -L : Bloquear cuenta de usuario
 $ sudo usermod -s : Cambio del shell por defecto 
 ```
