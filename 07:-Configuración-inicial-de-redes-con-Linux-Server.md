@@ -91,9 +91,16 @@ $ sudo deluser <nombre_usuario>
 
 #### 4.3 Modificación de usuarios
 Una vez dados de alta los usuarios, podemos modificar cualquiera de sus datos, como el directorio personal de trabajo, shell por defecto, tiempos de espiración de la contraseña , etc.
-Para poder realizar todas estas modificaciones utilizaremos el comando *_usermod_*y sus variantes para aplicar los diferentes cambios que se pueden realizar.
+Para poder realizar todas estas modificaciones utilizaremos el comando _*usermod*_ y sus variantes para aplicar los diferentes cambios que se pueden realizar.
 
 ```Bash
-$ sudo usermod
+$ sudo usermod -d : Nuevo directorio personal de trabajo
+$ sudo usermod -e : Modificar fecha de espiración de la cuanta de usuario
+$ sudo usermod -g : Cambiar el GID del grupo al que pertenece
+$ sudo usermod -l : Modificar el login del usuario
+$ sudo usermod -L : Bloquear cuenta de usuario
+$ sudo usermod -s : Cambio del shell por defecto 
 ```
+
+#### 4.4. Gestión de contraseñas
  
