@@ -73,6 +73,7 @@ Después de introducir la contraseña del usuario el SO nos pedira que terminemo
 * Work Phone                          
 * Home Phone
 * Others
+
 Como bien muestro en la siguiente foto
 
 ![users2](http://i.gyazo.com/fc4d1b4da57be7347757e0185df079df.png)
