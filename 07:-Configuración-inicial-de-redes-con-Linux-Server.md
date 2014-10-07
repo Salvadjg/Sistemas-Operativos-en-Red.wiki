@@ -80,7 +80,7 @@ Como bien muestro en la siguiente foto
 
 Realizados todos estos pasos ya tendremos nuestro nuevo usuario Linux creado
 
-### 4.2. Borrado y eliminación de usuarios Linux
+#### 4.2. Borrado y eliminación de usuarios Linux
 Lo primero que necesitamos saber antes de proceder al borrado o eliminación de un usuario en Linux es si disponemos de los privilegios necesarios para realizar dicho operación, dado que tengamos los permisos pertinentes procederemos a realizar el siguiente comando para la eliminación del usuario Linux:
 
 ```Bash
@@ -88,3 +88,12 @@ $ sudo deluser <nombre_usuario>
 ```
 
 ![deluser](http://i.gyazo.com/06cf91b96d7e1a840292339b7aaa39c9.png)  
+
+#### 4.3 Modificación de usuarios
+Una vez dados de alta los usuarios, podemos modificar cualquiera de sus datos, como el directorio personal de trabajo, shell por defecto, tiempos de espiración de la contraseña , etc.
+Para poder realizar todas estas modificaciones utilizaremos el comando *_usermod_*y sus variantes para aplicar los diferentes cambios que se pueden realizar.
+
+```Bash
+$ sudo usermod
+```
+ 
