@@ -66,4 +66,15 @@ $ sudo adduser <nombre_usuario>
 Seguidamente nos aparecerá todos los datos que el sistema ha creado para el Usuario que hemos creado y nos pedirá que introduzcamos la contraseña pertinente
 
 ![users](http://i.gyazo.com/e5df57cc7ad96bc57a5ed12a6140669f.png)
+
+Después de introducir la contraseña del usuario el SO nos pedira que terminemos de rellenar los campos necesarios para el usuario, así como: * Nombre completo
+                           * Room Number 
+                           * Work Phone
+                           * Home Phone
+                           * Others
+Como bien muestro en la siguiente foto
+
+![users2](http://i.gyazo.com/fc4d1b4da57be7347757e0185df079df.png)
+
+Realizados todos estos pasos ya tendremos nuestro nuevo usuario Linux creado
   
