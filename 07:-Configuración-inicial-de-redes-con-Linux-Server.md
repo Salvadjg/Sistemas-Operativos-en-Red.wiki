@@ -101,9 +101,11 @@ $ sudo usermod -e
 # Cambiar el GID del grupo al que pertenece 
 $ sudo usermod -g 
 # Modificar el login del usuario 
-$ sudo usermod -l  
-$ sudo usermod -L : Bloquear cuenta de usuario
-$ sudo usermod -s : Cambio del shell por defecto 
+$ sudo usermod -l
+# Bloquear cuenta de usuario  
+$ sudo usermod -L 
+# Cambio del shell por defecto 
+$ sudo usermod -s 
 ```
 
 #### 4.4. Gestión de contraseñas
