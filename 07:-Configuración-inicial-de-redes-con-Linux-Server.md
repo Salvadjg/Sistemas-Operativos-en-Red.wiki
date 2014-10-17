@@ -138,5 +138,17 @@ Algunos de estos grupos son los siguientes:
 * **dhcp**: Los usuarios que pertenezcan a este grupo podrán administrar el servicio DHCP del equipo.
 
 ##### Operaciones de administración de grupos 
+```bash
+$ # Añadir Grupo
+$ sudo addgroup (nombre del grupo)
+$ # Añadir usuario al brupo
+$ sudo adduser (nombre usuario) (nombre del grupo)
+$ # Modificar un grupo
+$ sudo groupmod -g 1400 -n manten (nombre del grupo)
+```
+
+#### 4.6 Fichero para la gestión de usuarios y grupos
+
+![tabla](http://i.gyazo.com/f2815238db537009e2af4c290374a636.png)
 
  
