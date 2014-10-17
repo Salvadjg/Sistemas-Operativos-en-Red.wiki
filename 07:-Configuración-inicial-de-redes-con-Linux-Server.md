@@ -137,6 +137,6 @@ Algunos de estos grupos son los siguientes:
 * **ssh**: Grupo al que pertenecerán usuarios a los que se les permita conexión remota al sistema por SSH
 * **dhcp**: Los usuarios que pertenezcan a este grupo podrán administrar el servicio DHCP del equipo.
 
-### Operaciones de administración de grupos 
+##### Operaciones de administración de grupos 
 
  
