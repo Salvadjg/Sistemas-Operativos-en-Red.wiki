@@ -109,4 +109,20 @@ $ sudo usermod -s
 ```
 
 #### 4.4. Gestión de contraseñas
+En los puntos anteriores hemos aprendido a modificar todo tipo de parámetros de la cuenta de usuarios, en este apartado vamos a aprender a modificar la contraseña o bien gestionar las contraseñas en cuanto a caducidad, todo esto lo aremos mediante el comando _**chage**_.
+
+**EJEMPLOS**
+```bash
+$ # Este comando nos muestra la configuración que tiene la contraseña del usuario
+$ sudo chage -l (nombre usuario)
+$ # Para indicar que la contraseña del usuario caduque a los 60 días
+$ sudo chage -M 60 (nombre usuario)
+$ # Número de días que tienen que transcurrir para que el usuario modifique la contraseña
+$ sudo chage -m 20 (nombre usuario)
+$ # Si queremos que le avise del cambio de contraseña 2 días antes (por defecto esta fijado en 7 días)
+$ sudo change -W 2 (nombre ususario)
+$ # Límite de validez de la cuenta de usuario (formato de fecha YYYY-MM-DD)
+$ sudo chage -E 2013-12-01 (nombre de usuario)
+```
+
  
