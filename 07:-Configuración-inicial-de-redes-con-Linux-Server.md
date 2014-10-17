@@ -123,6 +123,20 @@ $ # Si queremos que le avise del cambio de contraseña 2 días antes (por defect
 $ sudo change -W 2 (nombre ususario)
 $ # Límite de validez de la cuenta de usuario (formato de fecha YYYY-MM-DD)
 $ sudo chage -E 2013-12-01 (nombre de usuario)
+$  # También podemos realizar cambios de contraseñas mediante el comando **passwd**
+# el cual nos permite modificar la contraseña al usuario.
+$ sudo passwd (nombre usuario) 
 ```
+
+#### 4.5 Gestión de Grupos
+Todos los usuarios tienen que permanecer necesariamente a un grupo para estar identificado en el sistema.
+Algunos de estos grupos son los siguientes:
+* **root**: A este grupo pertenece el usuario rooty a otros usuarios que queramos dejar que administren casi por completo el ordenador local, root tiene acceso completo y sin restricciones al equipo o dominio.
+* **users**: Grupo general de usuarios. Normalmente todo usuario que creemos se asignara de forma automática a este grupo
+* **admin**: Grupo con privilegios de administración en el sistema al que pertenecen.
+* **ssh**: Grupo al que pertenecerán usuarios a los que se les permita conexión remota al sistema por SSH
+* **dhcp**: Los usuarios que pertenezcan a este grupo podrán administrar el servicio DHCP del equipo.
+
+### Operaciones de administración de grupos 
 
  
