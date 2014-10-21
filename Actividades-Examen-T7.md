@@ -64,6 +64,7 @@ Que son expulsados del grupo ya que no existe, pero como usuarios no les pasa na
 #sudo passwd "nombre de usuario" (y sus variaciones)
 
 #sudo chage (y sus variaciones)
+```
 
 ##### 19. Pueden grupos contener otros grupos?
 
