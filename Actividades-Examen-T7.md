@@ -68,5 +68,9 @@ Que son expulsados del grupo ya que no existe, pero como usuarios no les pasa na
 
 ##### 19. Pueden grupos contener otros grupos?
 
+No, lo que si que se puede es que varios usuarios formen parte de diferentes grupos
+
 ##### 21. Puede tener un usuario dos entradas en el fichero /etc/psswd?
+
+No, ya que cada usuario tiene una única contraseña
 
