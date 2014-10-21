@@ -41,5 +41,31 @@ Si, para que lleve a cavo la configuración definitiva
 
 Common Unix Printing System (Sistema de impresión común de Unix)
 
- 
- 
+##### 12. Es lo mismo iniciar sesión en modo local que en modo remoto?
+
+##### 13. Cual es el protocolo que se utiliza para iniciar sesión en forma remota en un equipo Linux Server?
+
+El protocolo SSH
+
+##### 14. Que herramientas se utiliza habitualmente para iniciar sesión de forma remota en Linux Server?
+
+ La herramienta Putty
+
+##### 15. Es lo mismo iniciar sesion con Telnet que con SSH?
+
+##### 16. Si iniciamos sesión con un usuario estándar de forma remota en Linux Server, ¿podemos instalar software en Linux Server?
+
+##### 17. Si eliminamos un grupo, ¿que ocurre con los usuarios que pertenecen al mismo?
+
+Que son expulsados del grupo ya que no existe, pero como usuarios no les pasa nada.
+
+##### 18. Que comandos se utilizan para gestionar contraseñas?
+```bash
+#sudo passwd "nombre de usuario" (y sus variaciones)
+
+#sudo chage (y sus variaciones)
+
+##### 19. Pueden grupos contener otros grupos?
+
+##### 21. Puede tener un usuario dos entradas en el fichero /etc/psswd?
+
