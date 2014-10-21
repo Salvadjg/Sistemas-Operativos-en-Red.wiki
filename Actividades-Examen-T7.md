@@ -8,5 +8,9 @@ Que estas logueado como usuario normal
 Que estas logueado como superusuario o administrador
 
 #####4. Di al menos dos formas de apagar el equipo si hemos iniciado sesión como root.
+```bash
+apagar sistema inmediatamente
+# shutdown -h now
+
  
  
