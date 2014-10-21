@@ -12,5 +12,9 @@ Que estas logueado como superusuario o administrador
 apagar sistema inmediatamente
 # shutdown -h now
 
+apaga sistema en 5 minutos
+#shutdown -h 5
+```
+
  
  
