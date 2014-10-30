@@ -13,7 +13,7 @@ $ grep -e
 $ grep -r
 # Muestra líneas que coinciden con el patrón usado
 $ grep -v
-# Distingue entre MAYUS y minus
+# Ignora entre MAYUS y minus
 $ greb -i
 # Numera las líneas en la salida
 $ greb -n
