@@ -32,3 +32,13 @@ Los usuarios que tengan permisos de administradores.
 $ sudo -s
 $ passwd
 ```
+
+###Actividad 8
+**¿De qué forma se puede administrar SWAT desde otro equipo de red?**
+COn la aplicación dcpromo
+
+###Actividad 9
+**¿En que ubicacion podemos encontrar el fichero de configuración smb.conf de SAMBA?
+```bash
+#Lo encontramos dentro de 
+$ /
