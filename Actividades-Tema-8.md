@@ -38,7 +38,32 @@ $ passwd
 COn la aplicación dcpromo
 
 ###Actividad 9
-**¿En que ubicacion podemos encontrar el fichero de configuración smb.conf de SAMBA?
+**¿En que ubicacion podemos encontrar el fichero de configuración smb.conf de SAMBA?**
 ```bash
 #Lo encontramos dentro de 
-$ /
+$ /etc/samba
+
+###Actividad 10
+**¿Que indican los caracteres # y ; en el fichero smb.conf?**
+Indica que son comentarios, lo cual no hace referencia a nada de la configuración
+
+###Actividad 11
+**¿Qué significa cada una de las partes de esta línea: http://localhost:901?**
+
+###Actividad 12 
+**¿Puede cualquier usuario administrar el SWAT?**
+No, solo los usuarios con permisos de superusuario o administradores
+
+###Actividad 13
+**¿En que parte de SWAT podemos modificar la configuración del servidor Samba?**
+
+
+###Actividad 14
+**¿Que significa cada uno de los siguientes parámetros en el fichero smb.conf?**
+
+* a) workgroup: 
+* b) netbios name:
+* c) security:
+
+
+
