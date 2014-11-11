@@ -50,6 +50,9 @@ Indica que son comentarios, lo cual no hace referencia a nada de la configuraci�
 
 ###Actividad 11
 **¿Qué significa cada una de las partes de esta línea: http://localhost:901?**
+* http: protocolo
+* localhost: Ip del servidor
+* :901: Puerto desde el cual trabajamos
 
 ###Actividad 12 
 **¿Puede cualquier usuario administrar el SWAT?**
@@ -64,7 +67,7 @@ No, solo los usuarios con permisos de superusuario o administradores
 
 * a) workgroup: Grupo de trabajo de la red local
 * b) netbios name: Nombre del equipo de red
-* c) security: Seguridad para SAMBA
+* c) security: Permite la entrada a los usuarios dados de alta en el Servidor SAMBA
 * d) preferred master: Controla si SAMBA es un examinador principal de listas para su grupo de trabajo
 * e) domain loggons: Poner al servidor SAMBA como controlador primario de dominios
 
@@ -75,6 +78,56 @@ Los servicios de samba se reinician de la siguiente forma:
 ```bash
 $ /etc/init.d/samba restart
 ```
+
+###Actividad 16
+**¿Qué entrada del fichero smb.conf se utiliza para habilitar el inicio de sesión de usuarios en el controlador de dominios?**
+
+###Actividad 17
+**¿Qué comando se utiliza para listar los usuarios de SAMBA en un equipo?**
+Listaremos los usuarios de samba con el comando:
+```bash
+$ sudo pdbedit -L
+$ sudo pdbedit -Lv
+```
+
+###Actividad 18 
+**¿Cuantas contraseñas tiene root si es usuario Linux, administra SWAT y es usuario SAMBA?**
+Con una contraseña es suficiente, pero no es lo racomendable ya que puedes utilizar diferentes contraseñas en cada servicio.
+
+###Actividad 19
+**¿De qué forma se asigna una contraseña SAMBA a un usuario?**
+Se le otorga la contraseña a un usuario con el siguiente comando:
+```bash
+$ sudo smbpasswd -a (nombre usuario)
+```
+
+###Actividad 20
+**¿Qué formas conoces de agregar usuarios SAMBA al sistema?**
+Podemos agregar usuarios a SAMBA de la siguiente forma:
+```bash
+$ sudo adduser "nombre usuario"
+```
+
+###Actividad 21
+**¿Cuantas formas conoces de administrar recursos compartidos en SAMBA?**
+La forma mas común es, creando una carpeta, se le da permisos a la carpeta, se añade al fichero smb.conf y se reinicia el servicio samba para que todo esto tenga efecto.
+
+###Actividad 22
+**¿Qué parámetros hay que indicar para que cualquier usuario de la red pueda acceder a un recurso SAMBA y pueda escribir en el?**
+Darle permisos a la carpeta con el comando:
+```bash
+$ sudo chmod 777 (nombnre del archivo o carpeta)
+```
+
+###Actividad 23 
+**¿es correcto el comando $ sudo smbclient //192.168.1.0/world?**
+El comando es el correcto
+
+###Actividad 24
+**¿Qué comandos se utiliza para saber qué equipos hay en la red en entorno comando?**
+
+
+
 
 
 
