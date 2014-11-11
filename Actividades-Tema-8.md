@@ -42,6 +42,7 @@ COn la aplicación dcpromo
 ```bash
 #Lo encontramos dentro de 
 $ /etc/samba
+```
 
 ###Actividad 10
 **¿Que indican los caracteres # y ; en el fichero smb.conf?**
@@ -61,9 +62,19 @@ No, solo los usuarios con permisos de superusuario o administradores
 ###Actividad 14
 **¿Que significa cada uno de los siguientes parámetros en el fichero smb.conf?**
 
-* a) workgroup: 
-* b) netbios name:
-* c) security:
+* a) workgroup: Grupo de trabajo de la red local
+* b) netbios name: Nombre del equipo de red
+* c) security: Seguridad para SAMBA
+* d) preferred master: Controla si SAMBA es un examinador principal de listas para su grupo de trabajo
+* e) domain loggons: Poner al servidor SAMBA como controlador primario de dominios
+
+###Actividad 15
+**¿Como se reinician los servicios de SAMBA?**
+
+Los servicios de samba se reinician de la siguiente forma:
+```bash
+$ /etc/init.d/samba restart
+```
 
 
 
