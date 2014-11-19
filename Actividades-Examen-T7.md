@@ -27,7 +27,7 @@ Si, pero solo shutdown puede hacer funciones de reboot, pero reboot no puede rea
 El archivo Sources.list
 
 #####. 8. Como podemos saber que puertos están abiertos en el equipo Linux Server?
-Con el comando _netstat_
+Con el comando _netstat_ -anp --tcp
 
 ##### 9. Que paquetes son estrictamente necesarios para instalar la compartición de archivos y compatibilidad con Windows?
 
