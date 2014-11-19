@@ -7,7 +7,7 @@
 
 ### Actividad 2
 #####¿Puede utilizarse cualquier versión de Linux Ubuntu como servidor de red?
-No, solo podremos usar como servidor de red las versiones Linux Ubuntu **SERVER** 
+Si, aunque hay versiones de Server diseñadas para este fin **SERVER** 
 
 ### Actividad 3
 #####¿Podemos instalar Linux Server y Desktop Server en cualquier tipo de hardware? Indica los requisitos mínimos de instalación para cada uno de estos SO.
