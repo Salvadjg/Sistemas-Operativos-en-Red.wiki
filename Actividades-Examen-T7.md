@@ -35,13 +35,11 @@ Con Samba-server
 
 ##### 10. Es necesario reiniciar el equipo tras instalar Samba?
 
-Si, para que lleve a cavo la configuración definitiva
+No, lo que se puede hacer es reiniciar el servicio SAMBA
 
 ##### 11. Que significa CUPS? 
 
 Common Unix Printing System (Sistema de impresión común de Unix)
-
-##### 12. Es lo mismo iniciar sesión en modo local que en modo remoto?
 
 ##### 13. Cual es el protocolo que se utiliza para iniciar sesión en forma remota en un equipo Linux Server?
 
@@ -53,11 +51,14 @@ El protocolo SSH
 
 ##### 15. Es lo mismo iniciar sesion con Telnet que con SSH?
 
+No, la diferencia esta en la seguridad. SSH es un protocolo con seguridad
+
 ##### 16. Si iniciamos sesión con un usuario estándar de forma remota en Linux Server, ¿podemos instalar software en Linux Server?
+Si, siemrpe y cuando el usuario tenga los privilegios pertinentes
 
 ##### 17. Si eliminamos un grupo, ¿que ocurre con los usuarios que pertenecen al mismo?
 
-Que son expulsados del grupo ya que no existe, pero como usuarios no les pasa nada.
+Pierden los privilegios que tuviesen en este y son expulsados del grupo ya que no existe, pero como usuarios no les pasa nada. 
 
 ##### 18. Que comandos se utilizan para gestionar contraseñas?
 ```bash
