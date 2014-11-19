@@ -6,16 +6,17 @@ El servicio SAMBA recibia el nombre de SMB (Server Message Block) en la actualid
 ### Actividad 2
 **¿Es necesario reiniciar el equipo cuadno terminamos de instalar SAMBA?**
 
-No es necesario, el sistema reconoce directamente el servicio SAMBA sin necesidad de reiniciar
+No es necesario, el sistema reconoce directamente el servicio SAMBA sin necesidad de reiniciar el pc, con reiniciar el servicio sobra
 
 ###Actividad 3
 **¿Es necesario el paquete smbclient en el Servidor SAMBA?**
 
-No, no es necesario
+Si, si queremos explorar los recursos compartidos, sino es asi no.
 
 ###Actividad 4
 **¿Se puede administrar SAMBA sin instalar SWAT?**
-Si
+
+Si, basta con editar el fichero /etc/samba/smb.comf
 
 ###Actividad 5
 **La contraseña de root para administrar SWAT, ¿tiene que ser obligatoriamente la misma que la que se utiliza para entrar al sistema?**
@@ -35,7 +36,7 @@ $ passwd
 
 ###Actividad 8
 **¿De qué forma se puede administrar SWAT desde otro equipo de red?**
-COn la aplicación dcpromo
+Introduciendo en el navegador desde el que lo queremos administar: _http:://localhost:901_
 
 ###Actividad 9
 **¿En que ubicacion podemos encontrar el fichero de configuración smb.conf de SAMBA?**
@@ -51,7 +52,7 @@ Indica que son comentarios, lo cual no hace referencia a nada de la configuraci�
 ###Actividad 11
 **¿Qué significa cada una de las partes de esta línea: http://localhost:901?**
 * http: protocolo
-* localhost: Ip del servidor
+* localhost: Máquina local a la cual nos pretendemos conectar
 * :901: Puerto desde el cual trabajamos
 
 ###Actividad 12 
@@ -61,14 +62,13 @@ No, solo los usuarios con permisos de superusuario o administradores
 ###Actividad 13
 **¿En que parte de SWAT podemos modificar la configuración del servidor Samba?**
 
+En la sección Global, aquí trabajaremos para definir los parámetros de configuración generales del servidos SAMBA
 
 ###Actividad 14
 **¿Que significa cada uno de los siguientes parámetros en el fichero smb.conf?**
 
-* a) workgroup: Grupo de trabajo de la red local
-* b) netbios name: Nombre del equipo de red
-* c) security: Permite la entrada a los usuarios dados de alta en el Servidor SAMBA
-* d) preferred master: Controla si SAMBA es un examinador principal de listas para su grupo de trabajo
+* a) workgroup: Nombre del NetBios del dominio que queremos crear
+* b) netbios name: Nombre del NetBios del equipo, no tiene porque coincidir con el de workgroup
 * e) domain loggons: Poner al servidor SAMBA como controlador primario de dominios
 
 ###Actividad 15
@@ -77,10 +77,14 @@ No, solo los usuarios con permisos de superusuario o administradores
 Los servicios de samba se reinician de la siguiente forma:
 ```bash
 $ /etc/init.d/samba restart
+$ sudo smbd stop
+$ sudo smbd start
 ```
 
 ###Actividad 16
 **¿Qué entrada del fichero smb.conf se utiliza para habilitar el inicio de sesión de usuarios en el controlador de dominios?**
+
+En la entrada _**domaing logons = yes**_
 
 ###Actividad 17
 **¿Qué comando se utiliza para listar los usuarios de SAMBA en un equipo?**
