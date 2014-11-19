@@ -110,6 +110,7 @@ $ sudo smbpasswd -a (nombre usuario)
 Podemos agregar usuarios a SAMBA de la siguiente forma:
 ```bash
 $ sudo adduser "nombre usuario"
+$ sudo smbpasswd -a "nombre usuario"
 ```
 
 ###Actividad 21
