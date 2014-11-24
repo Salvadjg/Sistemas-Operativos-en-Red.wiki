@@ -130,10 +130,28 @@ El comando es el correcto
 
 ###Actividad 24
 **¿Qué comandos se utiliza para saber qué equipos hay en la red en entorno comando?**
+El comando utilizado para esto es el comando namp con algún parámetro, tal y como se muestra a continuación:
+```bash  
+sudo nmap -sP  
+sudo nmap -sT -PI -PT
+```
 
+###Actividad 26
+**¿Con qué comando podemos conocer los recursos compartidos de un equipo en la red?**
+Con el comando smbclient
 
+###Actividad 30
+**¿De qué forma indicamos que cualquier usuario de la red tiene acceso a un recurso compartido en Linux?**
+Marcando la casilla en el fichero smb.conf indicando guest ok = yes.
 
+###Actividad 31
+**¿Son iguales los usuarios Linux y los usuarios Samba?**
+No. Aunque tienen relación, no son iguales, y se dan de alta para cuestiones diferentes.
 
+###Actividad 32
+**¿De qué forma se gestionan usuarios UNIX? ¿Y los usuarios Samba?**
+Con los comandos adduser, deluser, addgroup y usermod
 
-
-
+###Actividad 33
+**¿Con qué herramienta se administran gráficamente los usuarios y recursos Samba?**
+Con SWAT en las pestañas Pasword y Shares
