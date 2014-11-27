@@ -23,7 +23,13 @@ Para administrar Samba, y sobre todo para tocar el fichero de configuración de 
 
 ### 2. Ubuntu Server como controlador de dominio
 
-En este apartado vamos a tratar con un Ubuntu Server para utilizarlo como controlador de Dominios, en linux server a diferencia como en Windows no hay una aplicación determinada como es _**dcpromo**_ 
+En este apartado vamos a tratar con un Ubuntu Server para utilizarlo como controlador de Dominios, en linux server a diferencia como en Windows no hay una aplicación determinada como es _**dcpromo**_ que nos permita realizar la promoción del servidor independiente a controlador de dominio.
+En Linux Server configurar un equipo como controlador de dominios se lleva a cabo mediante la modificación y retoque del fichero _**smb.conf**_, también se puede trabajar desde SWAT.
 
+
+#FOTO
+
+####2.2 Acceder a recursos compartidos desde Windows o Linux
+Para acceder a los recursos compartidos de otros equipos, tenemos que tener claro si lo vamos a hacer desde Windows o Linux y de si tienen interfaz gráfica o no.
 
 
