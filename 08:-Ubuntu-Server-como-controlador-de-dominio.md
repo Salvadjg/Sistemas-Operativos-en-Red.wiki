@@ -4,7 +4,21 @@ Gracias a este protocolo, hacemos posible que ordenadores con Linux o Mac OS X s
 
 ####1.1 Instalación de Samba
 En este enlace tenemos una pequeña guía para hacer que nuestra instalación de Samba sea mas sencilla.
+
 [Instalación y configuración SAMBA](http://www.howtoforge.com/samba-server-ubuntu-14.04-lts)
 
+#### 1.2 Fichero de configuración Samba
+Una vez instalado todo lo anterior y con el servicio samba funcionando en nuestra máquina, podemos proceder a configurar el fichero **_smb.conf_** que esta en la dirección:
+```bash
+$ /etc/samba/smb.conf
+```
+La mayor parte de la configuración de este servicio se realiza en dicho fichero.
+
+####1.3 Administración Samba
+Para administrar Samba, y sobre todo para tocar el fichero de configuración de este servicio hay 2 formas totalmente diferentes de hacerlo:
+
+* **Localmente desde un terminal:** Como lo realizado anteriormente en el apartado de instalación.
+
+* **Remotamente desde un navegador:** Mediante una herramienta y en un entorno gráfico llamada **SWAT** (Samba Web Administration Tool), la cual nos permite acceder remotamente a través de un navegador. 
 ### 2. Ubuntu Server como controlador de dominio
 
