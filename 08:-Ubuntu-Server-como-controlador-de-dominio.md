@@ -20,5 +20,10 @@ Para administrar Samba, y sobre todo para tocar el fichero de configuración de 
 * **Localmente desde un terminal:** Como lo realizado anteriormente en el apartado de instalación.
 
 * **Remotamente desde un navegador:** Mediante una herramienta y en un entorno gráfico llamada **SWAT** (Samba Web Administration Tool), la cual nos permite acceder remotamente a través de un navegador. 
+
 ### 2. Ubuntu Server como controlador de dominio
+
+En este apartado vamos a tratar con un Ubuntu Server para utilizarlo como controlador de Dominios, en linux server a diferencia como en Windows no hay una aplicación determinada como es _**dcpromo**_ 
+
+
 
