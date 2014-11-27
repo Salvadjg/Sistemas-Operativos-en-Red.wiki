@@ -52,8 +52,6 @@ Es el nombre de un protocolo y del programa que lo implementa, y sirve para acce
 #### Openssh-server
 OpenSSH es una versión libre de disposición de la Secure Shell ([SSH]), protocolo de la familia de herramientas para controlar de forma remota un ordenador o la transferencia de archivos entre ordenadores. OpenSSH proporciona un daemon server y herrramientas de cliente para facilitar las operaciones de control y de transferencia de archivos remotas, seguras y codificadas.
 
-####Configurar SSH
-
 
 ### 4. Usuarios en Linux Server
 En este apartado vamos a aprender a gestionar los Usuarios Locales del sistema, es decir, su gestión, alta, baja, y modificación solo afectaran al equipo que estemos gestionando estos usuarios, pero no al resto equipos de la red.
