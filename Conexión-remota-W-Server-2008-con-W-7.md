@@ -22,6 +22,9 @@ Ahora procedemos a autorizar al usuario para poder tener control remoto:
 
 ![a](http://i.gyazo.com/2c7a1fc611e9b8f14b14886c6df99cf4.png)
 
+Ahora tenemos que habilitar las conexiones de acceso remoto en el equipo destino, habilitamos la conexion de acceso remoto en la máquina con W Server 2008
+
+![x](http://i.gyazo.com/197abcdeae05e59c9da762b972156893.png)
 
 
 
