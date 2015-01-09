@@ -12,4 +12,6 @@ Trajeta de Red Windows Server 2008
 
 ![a](http://i.gyazo.com/edede71721c01e4a8572c1b5c42f80c2.png)
 
+Como segundo paso lo que tenemos que realizar es la creación de los usuarios para el acceso remoto
+
 
