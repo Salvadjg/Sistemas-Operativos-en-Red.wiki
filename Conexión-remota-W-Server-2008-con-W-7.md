@@ -12,6 +12,16 @@ Trajeta de Red Windows Server 2008
 
 ![a](http://i.gyazo.com/edede71721c01e4a8572c1b5c42f80c2.png)
 
-Como segundo paso lo que tenemos que realizar es la creación de los usuarios para el acceso remoto
+Como segundo paso lo que tenemos que realizar es la creación de los usuarios para el acceso remoto:
+
+Creación del usuario en W Server 2008
+
+![v](http://i.gyazo.com/b505bdc198a6f82bc524707f43732348.png)
+
+Ahora procedemos a autorizar al usuario para poder tener control remoto:
+
+![a](http://i.gyazo.com/2c7a1fc611e9b8f14b14886c6df99cf4.png)
+
+
 
 
