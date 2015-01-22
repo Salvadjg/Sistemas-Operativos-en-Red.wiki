@@ -34,6 +34,13 @@ Con estos pasos tendremos nuestro server configurado y listo para poder hacer un
 
 En esta máquina tendremos que configurar la tarjeta de red y con la configuración estando en la misma red que el server utilizaremos este como DNS de la máquina cliente.
 
+En este caso la IP de nuestro server es 192.168.1.2
+
+![server](http://i.gyazo.com/5f0a05e36f08901ad96f9c6beb27a5b4.png)
+
+Y ahora en nuestra máquina cliente introducimos lo siguiente: 
+
+![cliente](http://i.gyazo.com/17d82fbbabe5928a0f8f4cdd0dde2ab3.png)
 
 
 
