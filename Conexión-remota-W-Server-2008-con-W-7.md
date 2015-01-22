@@ -26,5 +26,11 @@ Ahora tenemos que habilitar las conexiones de acceso remoto en el equipo destino
 
 ![x](http://i.gyazo.com/197abcdeae05e59c9da762b972156893.png)
 
+Creamos un dominio desde el cual vamos a trabajar.
+
+
+
+
+
 
 
