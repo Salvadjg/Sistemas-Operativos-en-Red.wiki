@@ -30,6 +30,10 @@ Creamos un dominio desde el cual vamos a trabajar.
 
 ![d](http://i.gyazo.com/76af8f1b1a6854f6d412bd114dc712c0.png)
 
+Con estos pasos tendremos nuestro server configurado y listo para poder hacer una conexión remota, ahora necesitamos configurar nuestra máquina cliente en este caso con Win 7.
+
+En esta máquina 
+
 
 
 
