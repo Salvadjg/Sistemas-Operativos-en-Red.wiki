@@ -42,6 +42,17 @@ Y ahora en nuestra máquina cliente introducimos lo siguiente:
 
 ![cliente](http://i.gyazo.com/17d82fbbabe5928a0f8f4cdd0dde2ab3.png)
 
+Ahora tenemos que agregar a nuestro cliente en el mismo dominio que el server para ello vamos aquí: 
+
+![f](http://gyazo.com/e0636fe139a66963c434f819156ce684)
+
+Una vez dentro indicamos el nombre del equipo y el dominio del servidor
+
+![f](http://i.gyazo.com/6659c7cba1189a762b93144eedaac3cb.png)
+
+
+Una vez tengamos estos valores aceptamos y nos pedirán el usuario y la contraseña del servidor al cual nos vamos a conectar en este caso el Usuario es **ADMINISTRADOR**
+
 
 
 
