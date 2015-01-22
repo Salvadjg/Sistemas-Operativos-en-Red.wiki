@@ -55,6 +55,20 @@ Una vez tengamos estos valores aceptamos y nos pedirán el usuario y la contrase
 
 ![g](http://i.gyazo.com/c7db4dbc3d5f046d585e8d0b370aafc8.png)
 
+Si todo es correcto veremos esto:
+
+![v](http://i.gyazo.com/05c97b1355ed8f23c3ff3004dbb136f2.png)
+
+Aceptamos y nos pedirá que la máquina necesita ser reiniciada, una vez al reiniciar  se llegue al proceso de selección de usuarios veremos que nuestro usuario ya está dentro del dominio creado:
+
+![v](http://i.gyazo.com/9f5af02cd57d09ec5cbd6761e851af2d.png)
+
+Aquí para ingresar en el dominio del servidor como usuario tendremos que introducir el nombre del usuario seguido de una barra invertida y el dominio.
+
+EJEMPLO: ADMINISTRADOR\tamefo y la contraseña que tenga
+
+
+
 
 
 
