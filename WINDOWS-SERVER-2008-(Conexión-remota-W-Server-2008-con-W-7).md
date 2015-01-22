@@ -65,7 +65,18 @@ Aceptamos y nos pedirá que la máquina necesita ser reiniciada, una vez al rein
 
 Aquí para ingresar en el dominio del servidor como usuario tendremos que introducir el nombre del usuario seguido de una barra invertida y el dominio.
 
-EJEMPLO: ADMINISTRADOR\tamefo y la contraseña que tenga
+EJEMPLO: TAMEFO\Administrador y la contraseña que tenga, una vez dentro vamos a _conexión por acceso remoto_ y introducimos el nombre completo del servidor: TF-DC1-2K8.tamefo.com 
+
+![v](http://i.gyazo.com/aa2787388c8596285b0c3cd071175eec.png)
+
+introducimos nuevamente la contraseña
+
+![v](http://i.gyazo.com/831f9d753e7ed24352cf025da8865cbb.png)
+
+Y ya tendremos conexión remota con el servidor
+
+![v](http://i.gyazo.com/6c8d813315715bd4e1f12d35b81fcfe1.png)
+
 
 
 
