@@ -6,3 +6,5 @@ Para realizar la conexión remota entre estos dos sistemas operativos necesitamo
 En la máquina con Win Server 2008 tenemos que buscar y ejecutar el paquete DCPROMO ya instalado en la máquina
 
 ![dcpromo](http://i.gyazo.com/15131de986eaaccd3f10c43e7d59ae9f.png)
+
+Con este paquete tendremos instalados los servicios de dominio de Active Directory (AD DS)
