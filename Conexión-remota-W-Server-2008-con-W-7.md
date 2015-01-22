@@ -32,7 +32,9 @@ Creamos un dominio desde el cual vamos a trabajar.
 
 Con estos pasos tendremos nuestro server configurado y listo para poder hacer una conexión remota, ahora necesitamos configurar nuestra máquina cliente en este caso con Win 7.
 
-En esta máquina 
+En esta máquina tendremos que configurar la tarjeta de red y con la configuración estando en la misma red que el server utilizaremos este como DNS de la máquina cliente.
+
+
 
 
 
