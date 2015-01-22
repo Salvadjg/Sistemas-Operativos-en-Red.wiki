@@ -32,4 +32,37 @@ Servidor
 
 ##### Actividad 6: ¿Que sistema de archivos utilizaremos normalmente para instalar equipos en entorno Windows Server?
 
-##### Actividad 7: Si utilizamos el sistema de archivos FAT en servidores Windows, ¿Que ventajas y desventajas encontraremos respecto del sistema de archivos NTFS
+##### Actividad 7: Si utilizamos el sistema de archivos FAT en servidores Windows, ¿Que ventajas y desventajas encontraremos respecto del sistema de archivos NTFS?
+
+Ventajas: Que el FAT al formatearlo, pierde menos capacidad que el NTFS
+Desventajas:
+El disco duro se divide en bloques y es limitado
+Para poder gestionar los privilegios y los permisos de acceso y recursos.
+Gestionar discos con tamaños superiores a 32 gigas.
+Permite tener archivos de tamaño mayores a 4 gigas
+
+##### Actividad 8: ¿De qué tipo son las particiones que pueden gestionar los SO de la familia Server de Windows?
+
+Puede gestionar 3 tipos de particiones
+* Las primarias, la mas importante, es donde se instala el sistema operativo
+* las extendidas, es una partición de almacenamiento
+* las unidades lógicas. 
+
+
+##### Actividad 9: ¿Puedo instalar un SO en una partición que no está activa?
+
+El sistema operativo se podría instalar sin ningún problema, pero no se tendría acceso a ella al no estar activada
+
+##### Actividad 10: ¿Se pueden redimensionar particiones durante el proceso de instalación en Windows Server? Indica si es el caso, en qué versión se puede realizar esta operación.
+
+En windows server 2008 si, se puede redimensionar; en windows server 2003, no se puede redimensionar, solo borrar y crear. 
+
+##### Actividad 11: ¿Se puede instalar Windows 2008 R2 Server en particiones de tipo FAT32?
+
+
+##### Actividad 12: Indica qué servicios o funciones están instalados en Windows 2008 R2 Server al terminar la instalación del SO.
+
+
+##### Actividad 13:  ¿Puedo decidir, durante el proceso de instalación, las funciones que incorporará mi SO Windows Server? Indica esta respuesta para las dos versiones.
+
+No, las funciones se instalarán cuando el SO operativo este ya instalado.
