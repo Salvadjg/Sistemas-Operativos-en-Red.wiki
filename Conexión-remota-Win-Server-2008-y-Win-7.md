@@ -11,7 +11,7 @@ Con este paquete tendremos instalados los servicios de dominio de Active Directo
 
 Finalizada la instalación del paquete DCPROMO y para poder llegar a conectarnos remotamente necesitamos habilitar las conexiones con acceso remoto. 
 
-![remoto](http://i.gyazo.com/7b1e2ab47dd6a6799c590706ad893950.png)
+![remoto](http://i.gyazo.com/e3d0c394052ceec5eff84c9637a245b3.png)
 
 El siguiente paso que tenemos que realizar es el crear un dominio y darle nombre al equipo del Win Server 2008
 
