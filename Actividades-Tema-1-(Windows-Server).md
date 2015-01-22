@@ -28,14 +28,21 @@ Servidor
 
 ##### Actividad 4: ¿Cuántos equipos puedo integrar en una red local con o sin servidor?
 
+Sin: Puedes integrar 254
+Con: Puedes integrar 253 ya que el servidor ocupa otra red
+
 ##### Actividad 5: ¿ Se Puede instalar Windows 2008 R2 Server eb cualquier tipo de hardware? Indica los requerimientos mínimos de instalación para este sistema operativo.
+
+
 
 ##### Actividad 6: ¿Que sistema de archivos utilizaremos normalmente para instalar equipos en entorno Windows Server?
 
+Según la antigüedad del sistema operativo, pero lo mas normal seria utilizar NTFS 
+
 ##### Actividad 7: Si utilizamos el sistema de archivos FAT en servidores Windows, ¿Que ventajas y desventajas encontraremos respecto del sistema de archivos NTFS?
 
-Ventajas: Que el FAT al formatearlo, pierde menos capacidad que el NTFS
-Desventajas:
+* Ventajas: Que el FAT al formatearlo, pierde menos capacidad que el NTFS
+* Desventajas:
 El disco duro se divide en bloques y es limitado
 Para poder gestionar los privilegios y los permisos de acceso y recursos.
 Gestionar discos con tamaños superiores a 32 gigas.
