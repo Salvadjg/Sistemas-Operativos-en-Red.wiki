@@ -53,6 +53,8 @@ Una vez dentro indicamos el nombre del equipo y el dominio del servidor
 
 Una vez tengamos estos valores aceptamos y nos pedirán el usuario y la contraseña del servidor al cual nos vamos a conectar en este caso el Usuario es **ADMINISTRADOR**
 
+![g](http://i.gyazo.com/c7db4dbc3d5f046d585e8d0b370aafc8.png)
+
 
 
 
