@@ -21,4 +21,14 @@ Si, como en cualquier otro SO de Windows
 
 tameformacion.com
 
-##### Actividad 8   
+##### Actividad 8: ¿Es lo mismo un bosque que un árbol?
+
+El árbol es el nodo en si y el bosque es un conjunto de nodos
+
+##### Actividad 9: ¿Cuándo se crea el dominio raíz en una organización?
+
+
+##### Actividad 10: ¿Quién contiene la configuración del bosque?
+
+
+##### Actividad 11: Cuando agregamos nuevos dominios, ¿Qué tipo de elementos añadimos a la infraestructura de DA?
