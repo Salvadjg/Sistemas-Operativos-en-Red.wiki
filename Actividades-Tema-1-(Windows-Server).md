@@ -59,9 +59,11 @@ En windows server 2008 si, se puede redimensionar; en windows server 2003, no se
 
 ##### Actividad 11: ¿Se puede instalar Windows 2008 R2 Server en particiones de tipo FAT32?
 
+No, necesariamente tiene que ser particiones en NTFS
 
 ##### Actividad 12: Indica qué servicios o funciones están instalados en Windows 2008 R2 Server al terminar la instalación del SO.
 
+Servidor web, servidor de aplicaciones, servidor de impresoras, servidor de dominio de Directorio Activo, Servidor DHCP, servidor DNS, servidor de fax, servidor de archivos, servicio de acceso a políticas de red y terminal services
 
 ##### Actividad 13:  ¿Puedo decidir, durante el proceso de instalación, las funciones que incorporará mi SO Windows Server? Indica esta respuesta para las dos versiones.
 
