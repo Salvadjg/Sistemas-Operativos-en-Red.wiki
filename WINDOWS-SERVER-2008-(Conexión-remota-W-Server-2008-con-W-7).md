@@ -6,11 +6,11 @@ El primer paso que tenemos que realizar es tener instalado ambos sistemas operat
 
 Tarjeta de Red Windows 7
 
-![a](http://i.gyazo.com/64733bdcc155899b611afca833e3148b.png)
+![e](http://i.gyazo.com/986ad3311d8e4c422a75a9bdfa95f880.png)
 
 Trajeta de Red Windows Server 2008
 
-![a](http://i.gyazo.com/edede71721c01e4a8572c1b5c42f80c2.png)
+![3](http://i.gyazo.com/3c15318b540089924f1d4de5c0580dd4.png)
 
 Como segundo paso lo que tenemos que realizar es la creación de los usuarios para el acceso remoto:
 
