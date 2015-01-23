@@ -44,7 +44,7 @@ Y ahora en nuestra máquina cliente introducimos lo siguiente:
 
 Ahora tenemos que agregar a nuestro cliente en el mismo dominio que el server para ello vamos aquí: 
 
-![f](http://gyazo.com/e0636fe139a66963c434f819156ce684)
+![f](http://gyazo.com/e0636fe139a66963c434f819156ce684.png)
 
 Una vez dentro indicamos el nombre del equipo y el dominio del servidor
 
