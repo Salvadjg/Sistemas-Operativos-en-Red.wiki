@@ -24,9 +24,32 @@ Pasamos varios pasos con **siguiente**, asignaremos la casilla de _crear un domi
 
 ![v](http://i.gyazo.com/91aad58a8d70c3dfe8349d8c1e4571b1.png)
 
+le daremos el nombre de **tamefo.com**
+
+![v](http://i.gyazo.com/2a239babbf7923aaed8adbeb9b825558.png)
 
 
+indicaremos _Windows server 2008_
 
+![v](http://i.gyazo.com/d87820dd3d5da1b7fcd1b77daf0708cb.png)
+
+siguiente
+
+![s](http://i.gyazo.com/c0c5a516932d49f73c856793b0e2ccee.png)
+
+en la siguiente imagen le damos click en Si,......
+
+![z](http://i.gyazo.com/6d2eb4172d95c14daf8b409415a7d2c7.png) 
+
+le daremos a **SI**
+
+![b](http://i.gyazo.com/bbfef55de27381efbf30e5470b3d685a.png)
+
+Proceso de instalación
+
+![v](http://i.gyazo.com/1b41b00258e6d1b65ff2d37ce1707242.png)
+
+Al finalizar la instalación nos pedirá un reinicio del PC.
 
 Ahora tenemos que habilitar las conexiones de acceso remoto en el equipo destino, habilitamos la conexion de acceso remoto en la máquina con W Server 2008
 
@@ -82,8 +105,6 @@ introducimos nuevamente la contraseña
 Y ya tendremos conexión remota con el servidor
 
 ![v](http://i.gyazo.com/6c8d813315715bd4e1f12d35b81fcfe1.png)
-
-
 
 
 
