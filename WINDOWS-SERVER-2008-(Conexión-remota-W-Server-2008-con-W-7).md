@@ -16,6 +16,17 @@ Ahora en nuestra máquina con el server instalaremos el paquete DCPROMO
 
 ![b](http://i.gyazo.com/aa18ee7c46f33ad40cae14315e529954.png)
 
+Iniciamos la instalación
+
+![r](http://i.gyazo.com/4c431cb2d4b3ac1e76dcb66f882c78b4.png)
+
+Pasamos varios pasos con **siguiente**, asignaremos la casilla de _crear un dominio nuevo en un bosque nuevo_
+
+![v](http://i.gyazo.com/91aad58a8d70c3dfe8349d8c1e4571b1.png)
+
+
+
+
 
 Ahora tenemos que habilitar las conexiones de acceso remoto en el equipo destino, habilitamos la conexion de acceso remoto en la máquina con W Server 2008
 
