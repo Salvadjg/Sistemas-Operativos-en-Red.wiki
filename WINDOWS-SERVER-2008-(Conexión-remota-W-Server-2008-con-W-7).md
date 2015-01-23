@@ -12,21 +12,16 @@ Trajeta de Red Windows Server 2008
 
 ![3](http://i.gyazo.com/3c15318b540089924f1d4de5c0580dd4.png)
 
-Como segundo paso lo que tenemos que realizar es la creación de los usuarios para el acceso remoto:
+Ahora en nuestra máquina con el server instalaremos el paquete DCPROMO
 
-Creación del usuario en W Server 2008
+![b](http://i.gyazo.com/aa18ee7c46f33ad40cae14315e529954.png)
 
-![v](http://i.gyazo.com/b505bdc198a6f82bc524707f43732348.png)
-
-Ahora procedemos a autorizar al usuario para poder tener control remoto:
-
-![a](http://i.gyazo.com/2c7a1fc611e9b8f14b14886c6df99cf4.png)
 
 Ahora tenemos que habilitar las conexiones de acceso remoto en el equipo destino, habilitamos la conexion de acceso remoto en la máquina con W Server 2008
 
 ![x](http://i.gyazo.com/197abcdeae05e59c9da762b972156893.png)
 
-Creamos un dominio desde el cual vamos a trabajar.
+Creamos un dominio desde el cual vamos a trabajar y le damos nombre 
 
 ![d](http://i.gyazo.com/76af8f1b1a6854f6d412bd114dc712c0.png)
 
