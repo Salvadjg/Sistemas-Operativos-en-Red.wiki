@@ -40,3 +40,24 @@ El dominio raíz del bosque
 
 ##### Actividad 11: Cuando agregamos nuevos dominios, ¿Qué tipo de elementos añadimos a la infraestructura de DA?
 
+
+##### Actividad 12: Para crear una nueva estructura de dominio, ¿Que pasos tenemos que seguir?
+
+
+##### Actividad 13: ¿Se puede instalar un controlador de dominio adicional a un controlador de dominio principal?
+
+
+##### Actividad 14: ¿Y un controlador de dominio adicional para un bosque?
+
+##### Actividad 15: ¿Que tipos de objetos se manejan normalmente en DA?
+
+##### Actividad 16: ¿De que forma se reconoce cada objeto en el sistema?
+
+
+##### Actividad 17: ¿Qué tipos de usuarios podemos administrar desde la herramienta Administración de equipos?
+
+
+##### Actividad 18: ¿Es necesario configurar el servicio DNS para dar de alta un controlador de dominio en Windows Server?
+
+Lo configura automáticamente en la instalación  
+
