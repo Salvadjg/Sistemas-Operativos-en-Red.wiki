@@ -40,18 +40,26 @@ El dominio raíz del bosque
 
 ##### Actividad 11: Cuando agregamos nuevos dominios, ¿Qué tipo de elementos añadimos a la infraestructura de DA?
 
+Subdominios de otros dominios u otra infraestructura de árbol de dominio.
 
 ##### Actividad 12: Para crear una nueva estructura de dominio, ¿Que pasos tenemos que seguir?
 
+Lo primero es ejecutar el comando dcpromo,  seleccionar la opción, crear un dominio nuevo en un bosque nuevo, escribir el FQDN y seguir todos los pasos
 
 ##### Actividad 13: ¿Se puede instalar un controlador de dominio adicional a un controlador de dominio principal?
 
+Si, añadiendo nuevos subdominios.
 
 ##### Actividad 14: ¿Y un controlador de dominio adicional para un bosque?
 
+Si, añadiendo nuevos árboles a dicho bosque
+
 ##### Actividad 15: ¿Que tipos de objetos se manejan normalmente en DA?
 
+Usuarios globales, los grupos, equipos, unidades organizativas
+
 ##### Actividad 16: ¿De que forma se reconoce cada objeto en el sistema?
+
 
 
 ##### Actividad 17: ¿Qué tipos de usuarios podemos administrar desde la herramienta Administración de equipos?
