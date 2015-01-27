@@ -60,10 +60,11 @@ Usuarios globales, los grupos, equipos, unidades organizativas
 
 ##### Actividad 16: ¿De que forma se reconoce cada objeto en el sistema?
 
-
+El directorio activo y dns son espacios de nombres. Podemos entender un espacio de nombres como un área delimitada en la cual un nombre puede ser resuelto. La resolución de nombres es el proceso de traducción de un nombre en un objeto o información que lo representa.
 
 ##### Actividad 17: ¿Qué tipos de usuarios podemos administrar desde la herramienta Administración de equipos?
 
+Si tenemos instalado el active directory, solo podremos administrar usuarios globales, si no está instalado, solo se podrán administrar usuarios locales.
 
 ##### Actividad 18: ¿Es necesario configurar el servicio DNS para dar de alta un controlador de dominio en Windows Server?
 
