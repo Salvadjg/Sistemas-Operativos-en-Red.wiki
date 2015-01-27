@@ -1,26 +1,34 @@
 ##### Actividad 1: ¿Con qué herramienta crearemos usuarios en un equipo Windows Server que ha sido promovida a controlador de dominio?
 
+Dentro de herramientas administrativas, la herramienta administración de equipos
 
 ##### Actividad 2: ¿En qué equipo de la red podrán iniciar sesión estos usuarios?
 
+En el equipo que se haya creado localmente
 
 ##### Actividad 3:  Cuando tenemos promovido en equipo en Windows Server a controlador de dominio, ¿podemos creear usuarios locales para iniciar sesión en el equipo?
 
+No, en ese equipo no se podrán crear usuarios locales, solo globales que estos tambien podrán entrar en el equipo
 
 ##### Actividad 4: ¿ Desde dónde podemos crear grupos en el Directorio Activo?
 
+En la herramienta usuarios y grupos del active directory, dentro de las unidades organizativas
 
 ##### Actividad 5:¿ Es necesario crear los grupos en la unidad organizativa en la que vienen creados los grupos integrados en el sistema?
 
+No, se pueden crear en cualquier uo
 
 ##### Actividad 6: ¿Cuántos grupos podemos crear en un equipo con Directorio Activo?
 
+Todos los que se quieran, no hay límite
 
 ##### Actividad 7: SI eliminamos un grupo de usuarios, ¿eliminamos los usuarios que pertenecen al mismo?
 
+No, simplemente esos usuarios dejaran de pertenecer a dicho grupo
 
 ##### Actividad 8: ¿Podemos añadir grupos a ortos grupos de usuarios?
 
+Si
 
 ##### Actividad 9: ¿Podemos tener creados dos grupos con el mismo nombre en dos unidades organizativas diferentes?
 
