@@ -23,9 +23,15 @@ Si, es una forma sin ayuda de las opciones de Windows
 
 ##### Actividad 8: Si hemos iniciado sesión en un dominio, ¿podemos iniciar una segunda sesión con otro usuario en modo local?
 
+No, con un cliente solo podremos iniciar sesión una sola vez, tendremos que cerrar sesión del dominio y entrar de modo local.
+
 ##### Actividad 9: ¿Y con otro usuario del dominio?
 
+Tampoco, tendremos que cerrar siempre sesión para poder entrar con otro.
+
 ##### Actividad 10: ¿Se puede iniciar sesión en un dominio con un usuario local del equipo?
+
+No
 
 ##### Actividad 11: Cuando compartimos un recurso de un controlador de dominios, ¿estamos asignando permisos sobre el mismo?
 
