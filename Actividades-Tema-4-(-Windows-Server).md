@@ -1,5 +1,7 @@
 ##### Actividad 1: Una vez que tengamos integrado un equipo en un dominio, ¿podemos configurarlo para que forme solamente parte de un grupo de trabajo?
 
+No, solamente puedes formar parte de un grupo de trabajo o bien de un dominio
+
 ##### Actividad 2: ¿Qué hay que tener en cuenta antes de integrar un cliente en un dominio?
 
 * El nombre de cada equipo de la misma red física tiene que ser diferente
