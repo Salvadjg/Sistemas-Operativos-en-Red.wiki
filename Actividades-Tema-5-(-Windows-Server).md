@@ -1,10 +1,18 @@
 ##### Actividad 1: ¿Se pueden asignar perfiles móviles a todos los usuarios del dominio?
 
+Si, a todos aquellos que formen parte del dominio.
+
 ##### Actividad 2: ¿Se pueden asignar perfiles móviles a usuarios locales de un cliente Windows integrado en un dominio?
+
+No, los usuarios locales sólo pueden usarlo en su equipo
 
 ##### Actividad 3: ¿Dónde se guardan los perfiles móviles del usuario, en el equipo cliente o en el servidor? 
 
+En el servidor
+
 ##### Actividad 4: ¿Qué indica la variable de entorno %username%?
+
+Indica el nombre con el que se crea el perfil del usuario dentro de su carpeta
 
 ##### Actividad 5: ¿Que tipode memoria es la que conviene optimizar en un sistema con Windows Server?
 
@@ -12,11 +20,18 @@
 
 ##### Actividad 7: ¿En qué disco es conveniente ubicar el archivo de paginación en Windows Server?
 
+
+
 ##### Actividad 8: ¿Qué usuario pueden administrar la gestión de cuotas de disco?
+
+Los administradores y los administradores del dominio
 
 ##### Actividad 9: ¿Cuánto espacio de disco puede utilizar cualquier usuario del dominio sobre un recurso compartido que está en el controlador de dominio?
 
+
+
 ##### Actividad 10: ¿De qué forma podemos saber cuándo un usuario ha excedido la cuota del disco que tiene asignada?
+
 
 
 ##### Actividad 11: Si un usuario tiene acceso a dos carpetas del controlador de dominio y tiene una cuota de disco de 1 MB, ¿Cuanta información podrá almacenar en cada carpeta?
