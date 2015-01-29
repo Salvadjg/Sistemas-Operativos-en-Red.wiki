@@ -46,3 +46,19 @@ No, puede realizarse desde la pestaña de seguridad
 ##### Actividad 13: ¿Qué implica que un usuario tenga concedido el permiso de control total sobre un recurso del controlador de dominio?
 
 Que los usuarios pueden leer el contenido, cambiarlo, crearlo y ejecutar archivos en la carpeta.
+
+##### Actividad 14: Si un usuario tiene concedido el permiso de lecturasobre una carpeta compartida en el dominio, ¿puede crear nuevas carpetas dentro del mismo?
+
+No, ya que solo podrá ver y leer el contenido pero crear ni modificar el contenido de esa carpeta.
+
+##### Actividad 15: ¿Qué grupo por defecto tiene concedido permisos sobre cualquier recurso del dominio?
+
+El grupo de Administrador/es
+
+##### Actividad 16: ¿Puede cualquier usuario local compartir recursos del equipo cliente con los usuarios del dominio?
+
+No, para poder compartir tendrá que estar dentro del dominio
+
+##### Actividad 17: ¿Que particularidad tienen los recursos compartidos cuyo nombre termina en $?
+
+##### Actividad 18: ¿Qué recursos se dan a compartir inmediatamente después de la instalación y promoción a controlador de dominio de un equipo con Windows Server?
