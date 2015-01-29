@@ -10,11 +10,21 @@ Entramos en Usuarios y equios de Active Directory, una vez dentro veremos nuestr
 
 Una vez seccionado nuestro dominio tenemos que agregar un nuevo usuario desde el siguiente botón:
 
-![x](http://i.gyazo.com/0019a55e346e9211f79ad217d0503a75.png) 
+![G](http://i.gyazo.com/a7c94362ac1c6bfa75e5ad91fff0efe0.png)
 
 Introducimos la información de nuestro nuevo usuario
 
-[http://i.gyazo.com/a7c94362ac1c6bfa75e5ad91fff0efe0.png](d)
+![D](http://i.gyazo.com/a7c94362ac1c6bfa75e5ad91fff0efe0.png)
+
+Al darle a **SIGUIENTE** podremos introducir la contraseña con la que entrará el usuario nuevo, o bien indicarle que modifique su contraseña al iniciar sesión por primera vez.
+
+![D](http://i.gyazo.com/260e5827c4bfa8cbacdef3140d25422e.png)
+
+Una vez le demos a **Siguiente** le damos a **Finalizar** y ya tendremos nuestro usuario creado para funcionar desde nuestra máquina con Windows 7.
+
+Para entrar con nuestro nuevo usuario arrancamos nuestra máquina de Windows 7 y cuando nos pida identificarnos con el usuario le damos a **Otro Usuariio**
+
+
 
 
 
