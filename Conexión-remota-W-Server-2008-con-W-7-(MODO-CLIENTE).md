@@ -14,6 +14,8 @@ Una vez seccionado nuestro dominio tenemos que agregar un nuevo usuario desde el
 
 Introducimos la información de nuestro nuevo usuario
 
+[http://i.gyazo.com/a7c94362ac1c6bfa75e5ad91fff0efe0.png](d)
+
 
 
 
