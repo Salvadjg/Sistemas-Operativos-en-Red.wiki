@@ -17,6 +17,8 @@ En INICIO>MI EQUIPO(Botón derecho)>PROPIEDADES>CAMBIAR CONFIGURACIÓN>CAMBIAR
 
 ##### Actividad 6: ¿Se puede iniciar sesión en modo local si el equipo cliente está unido a un dominio?
 
+Si, en el cliente se podrá entrar de forma local 
+
 ##### Actividad 7: ¿El inicio de sesión **yaiza@midominio.com** es un nombre de inicio de sesión valido?¿En que tipo de clientes Windows?
 
 Si, es una forma sin ayuda de las opciones de Windows
