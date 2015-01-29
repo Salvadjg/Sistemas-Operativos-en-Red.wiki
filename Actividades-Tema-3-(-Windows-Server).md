@@ -56,20 +56,36 @@ No, la cuenta tendrá que estar habilitada para poder ingresar en ella
 
 ##### Actividad 15: ¿Es obligatorio configurar el servicio DNS para los usuarios se puedan validar en el dominio?
 
-
+No, ya se valida con el Active Directory
 
 ##### Actividad 16: ¿Es necesario configurar el servicio DNS para establecer conectividad entre dominios sin relaciones de confianza?
 
+Si, para los reenviadores
+
 ##### Actividad 17: ¿Quienes pueden establecer relaciones de confianza entre dominios?
+
+Los Administradores
 
 ##### Actividad 18: Si montamos una relación de confianza bidireccional del _dominio1_ con el _dominio2_ y del _dominio3_, ¿qué implicaciones tendrá este proceso?
 
+Que es una transitividad 
+
 ##### Actividad 19: ¿Cuántas plantillas de usuario se pueden crear en Directorio Activo?
+
+
 
 ##### Actividad 20: Si eliminamos la plantilla de usuario con la que hemos creado otros usuarios, ¿estos se eliminarán también?
 
+
+
 ##### Actividad 21: ¿Se puede utilizar el nombre **paco/user** como nombre de usuario de Directorio Activo?
+
+
 
 ##### Actividad 22: ¿Quienes pueden establecer delegaciones de uso y administración de dominio?
 
-##### Actividad 23: Una vez realizada la delegación de control, ¿se podrá administrar un dominio desde un cliente? 
+Los usuarios adminitradores
+
+##### Actividad 23: Una vez realizada la delegación de control, ¿se podrá administrar un dominio desde un cliente?
+
+Si,con permisos de administrador 
