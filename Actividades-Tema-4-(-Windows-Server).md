@@ -61,6 +61,10 @@ No, para poder compartir tendrá que estar dentro del dominio
 
 ##### Actividad 17: ¿Que particularidad tienen los recursos compartidos cuyo nombre termina en $?
 
+Deque no pueden ser vistos por la red.
+
 ##### Actividad 18: ¿Qué recursos se dan a compartir inmediatamente después de la instalación y promoción a controlador de dominio de un equipo con Windows Server?
+
+Todos a los que tengan permiso
 
 ##### Actividad 19: Cuando compartimos un recurso de un cliente, ¿Qué usuarios podrán acceder a él: locales o usuarios del dominio?
