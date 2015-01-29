@@ -37,6 +37,12 @@ No
 
 ##### Actividad 11: Cuando compartimos un recurso de un controlador de dominios, ¿estamos asignando permisos sobre el mismo?
 
+Si, el de lectura porque compartimos de una forma en concreto.
+
 ##### Actividad 12: ¿Es cierto que los permisos sobre un recurso solamente se pueden aplicar cuando este está compartido?
 
+No, puede realizarse desde la pestaña de seguridad
+
 ##### Actividad 13: ¿Qué implica que un usuario tenga concedido el permiso de control total sobre un recurso del controlador de dominio?
+
+Que los usuarios pueden leer el contenido, cambiarlo, crearlo y ejecutar archivos en la carpeta.
