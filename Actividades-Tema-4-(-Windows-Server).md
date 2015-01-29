@@ -2,9 +2,14 @@
 
 ##### Actividad 2: ¿Qué hay que tener en cuenta antes de integrar un cliente en un dominio?
 
+* El nombre de cada equipo de la misma red física tiene que ser diferente
+* La dirección ip de cada equipo dentro de una misma dirección física no puede ser la misma
+* La máscara de subred de los equipos en una misma red física debe ser la misma.
 
 ##### Actividad 3: ¿De qué forma se pueden unir clientes Windows a un dominio con Windows Server?
 
+Primero tenemos que crear el cliente en Windows Server una vez hecho esto procedemos a introducirlo en el mismo dominio:
+En INICIO>MI EQUIPO(Botón derecho)>PROPIEDADES>CAMBIAR CONFIGURACIÓN>CAMBIAR
 
 ##### Actividad 4: ¿Es necesario que el cliente que se va a integrar en un dominio cuente con una dirección IP válida?
 
@@ -13,6 +18,8 @@
 ##### Actividad 6: ¿Se puede iniciar sesión en modo local si el equipo cliente está unido a un dominio?
 
 ##### Actividad 7: ¿El inicio de sesión **yaiza@midominio.com** es un nombre de inicio de sesión valido?¿En que tipo de clientes Windows?
+
+Si, es una forma sin ayuda de las opciones de Windows
 
 ##### Actividad 8: Si hemos iniciado sesión en un dominio, ¿podemos iniciar una segunda sesión con otro usuario en modo local?
 
