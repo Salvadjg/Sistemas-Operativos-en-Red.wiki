@@ -58,12 +58,23 @@ A que es un proceso del Sistema Operativo
 
 ##### Actividad 16: ¿En qué ubicaciones se pueden hacer copias de seguridad completas de Windows Server?
 
+
+
 ##### Actividad 17: ¿Para qué se etiqueta un disco de copia de seguridad en Windows Server?
+
+
 
 ##### Actividad 18: ¿Podemos restaurar una copia de seguridad completa en otro equipo distinto pero de idénticas características a aquel en el que se realizó una copia de seguridad completa de Windows Server?
 
+
+
 ##### Actividad 19: ¿En conveniente programar tareas en un equipo que utilizamos muy de vez en cuando?
+
+
 
 ##### Actividad 20: ¿Se pueden asociar tareas programadas a eventos del sistema?
 
+
+
 ##### Actividad 21: ¿Podemos hacer que una tarea programada apague el sistema?  
+
