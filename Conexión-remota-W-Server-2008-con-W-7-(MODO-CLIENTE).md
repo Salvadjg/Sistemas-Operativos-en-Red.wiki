@@ -24,6 +24,17 @@ Una vez le demos a **Siguiente** le damos a **Finalizar** y ya tendremos nuestro
 
 Para entrar con nuestro nuevo usuario arrancamos nuestra máquina de Windows 7 y cuando nos pida identificarnos con el usuario le damos a **Otro Usuariio**
 
+![f](http://i.gyazo.com/f75b7be698cdca1fee41bddbdf197d36.png)
+
+Ahora entraremos con nuestro usuario introduciendo: **TAMEFO\salva** y la contraseña
+
+![bv](http://i.gyazo.com/b697dc1c4490243a435487d32d0e44de.png)
+
+De esta forma nos conectaremos a nuestro usuario creado en nuestro servidor que al mismo tiempo estará dentro de nuestro dominio.
+
+
+
+
 
 
 
