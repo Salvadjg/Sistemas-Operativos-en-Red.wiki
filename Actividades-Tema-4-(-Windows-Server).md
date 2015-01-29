@@ -70,3 +70,5 @@ Deque no pueden ser vistos por la red.
 Todos a los que tengan permiso
 
 ##### Actividad 19: Cuando compartimos un recurso de un cliente, ¿Qué usuarios podrán acceder a él: locales o usuarios del dominio?
+
+Siempre y cuando esté dentro de un dominio sólo podrán acceder los usuarios del mismo dominio
