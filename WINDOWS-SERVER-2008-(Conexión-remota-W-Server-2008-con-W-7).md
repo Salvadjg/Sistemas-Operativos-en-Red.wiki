@@ -1,4 +1,4 @@
-En este apartado veremos como conectar nuestro SO Windows Server 2008 de forma remota con Windows 7
+En este apartado veremos como conectar nuestro SO Windows Server 2008 de forma remota con Windows 7 con la cuenta del Administrador
 
 Video Tutorial : [Tutorial](https://www.youtube.com/watch?v=BdtBy69qaWg)
 
