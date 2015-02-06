@@ -107,6 +107,11 @@ Y ya tendremos conexión remota con el servidor
 ![v](http://i.gyazo.com/6c8d813315715bd4e1f12d35b81fcfe1.png)
 
 
+En esta foto está la configuración usada y como tiene que quedar nuestro servidor después de de su configuración
+
+![v](http://i.gyazo.com/5f68969a67ba5600734d08a074101cd1.png)
+
+
 
 
 
