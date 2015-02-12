@@ -70,7 +70,7 @@ A que es un proceso del Sistema Operativo
 
 ##### Actividad 19: ¿En conveniente programar tareas en un equipo que utilizamos muy de vez en cuando?
 
-
+Sí, para llevar un mantenimiento controlado de nuestro servidor
 
 ##### Actividad 20: ¿Se pueden asociar tareas programadas a eventos del sistema?
 
@@ -78,3 +78,4 @@ A que es un proceso del Sistema Operativo
 
 ##### Actividad 21: ¿Podemos hacer que una tarea programada apague el sistema?  
 
+Si
