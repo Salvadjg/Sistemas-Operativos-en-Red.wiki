@@ -15,7 +15,11 @@ En INICIO>MI EQUIPO(Botón derecho)>PROPIEDADES>CAMBIAR CONFIGURACIÓN>CAMBIAR
 
 ##### Actividad 4: ¿Es necesario que el cliente que se va a integrar en un dominio cuente con una dirección IP válida?
 
+Si
+
 ##### Actividad 5: ¿Podemos integrar un equipo en dos dominios diferentes?
+
+No
 
 ##### Actividad 6: ¿Se puede iniciar sesión en modo local si el equipo cliente está unido a un dominio?
 
