@@ -14,7 +14,9 @@ En el servidor
 
 Indica el nombre con el que se crea el perfil del usuario dentro de su carpeta
 
-##### Actividad 5: ¿Que tipode memoria es la que conviene optimizar en un sistema con Windows Server?
+##### Actividad 5: ¿Que tipo de memoria es la que conviene optimizar en un sistema con Windows Server?
+
+La memoria virtual
 
 ##### Actividad 6: ¿Se puede modificar la ubicación del archivo de paginación en Windows Server?
 
