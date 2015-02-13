@@ -29,7 +29,7 @@ le daremos el nombre de **tamefo.com**
 ![v](http://i.gyazo.com/2a239babbf7923aaed8adbeb9b825558.png)
 
 
-indicaremos _Windows server 2008_
+indicaremos _Windows server 2008_ (En el caso de trabajar con otros servidores y que estos no sean W Server 2008 que sean Server 2003 tendremos que marcar la casilla con Windows Server 2003)
 
 ![v](http://i.gyazo.com/d87820dd3d5da1b7fcd1b77daf0708cb.png)
 
