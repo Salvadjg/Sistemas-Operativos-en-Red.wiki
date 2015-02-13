@@ -33,7 +33,8 @@ indicaremos _Windows server 2008_ (En el caso de trabajar con otros servidores y
 
 ![v](http://i.gyazo.com/d87820dd3d5da1b7fcd1b77daf0708cb.png)
 
-siguiente
+En este paso nos instala automáticamente el servicio de dns necesario para poder utilizar el Active Directory,
+para seguir con la instalación le apretaremos a _Siguiente_
 
 ![s](http://i.gyazo.com/c0c5a516932d49f73c856793b0e2ccee.png)
 
